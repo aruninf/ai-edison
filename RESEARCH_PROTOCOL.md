@@ -67,11 +67,12 @@ Do not start by trying to invent a gadget or combine two commercial devices. Thi
 2. **Look for Unnoticed Natural Couplings:** Identify two everyday physical processes occurring simultaneously in nature (at interfaces, phase boundaries, thermal gradients, crystal defects, or biological membranes) that standard models treat as independent, and test whether they are secretly coupled.
 3. **Discover the Law First, Device Second:** State the unnoticed physical mechanism or scaling law on its own terms before asking what engineering application it enables.
 
-### Phase 0.5: Cross-Domain Synthesis (Two-Specialist Collision)
-Do not leave a discovery isolated inside one discipline. Collide two independent discoveries from **different physical domains** (as if two specialists from unrelated fields are solving each other's bottleneck):
-1. Identify the hard physical bottleneck in Discovery A (from Domain 1).
-2. Identify the exact non-obvious capability of Discovery B (from Domain 2).
-3. Merge them into a unified cross-domain mechanism where A and B overcome each other's scaling limits, then pass the merged mechanism into Phases 1 to 6.
+### Phase 0.5: Cross-Domain Synthesis (4-Step Two-Specialist Collision)
+Do not leave a discovery isolated inside one discipline, and do not guess random combinations. Execute these 4 steps to merge two unrelated domains systematically:
+1. **Bottleneck Extraction:** Write Domain A's hard physical wall as a single limiting variable or equation (e.g., thermalization time, Debye length, barrier height, or viscous damping).
+2. **Unrelated Domain Scan:** Pick Domain B from an unrelated physical axis (for example, pairing biological temporal memory with solid-state polymers, or phononic bandgaps with Kramers switching).
+3. **Timescale & Energy-Scale Match:** Check immediately that Domain B's mechanism operates at the same timescale ($\tau_B \sim \tau_A$) and exceeds thermal noise ($W_B > k_B T$) inside Domain A's regime. If it fails by $> 10\times$, kill it mid-check.
+4. **Novelty & Triviality Gate:** Verify the merged mechanism is not an already-named phenomenon in literature before passing it into Phases 1 to 6.
 
 ### Phase 1: Deconstruction
 Strip the problem to the requirement. List every assumption you carried in and mark each: **necessary / inherited / decorative**. Delete the decorative ones. Identify what is physically required to satisfy the requirement versus what is merely customary.
