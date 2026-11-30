@@ -1,6 +1,6 @@
-# Master Vector Catalog (Vectors 01 to 87)
+# Master Vector Catalog (Vectors 01 to 89)
 
-This directory contains all 87 first-principles discovery vectors across 83 dossier files (Vectors 25 to 29 are consolidated in [25-29-second-divergent-pass.md](./25-29-second-divergent-pass.md)).
+This directory contains all 89 first-principles discovery vectors across 85 dossier files (Vectors 25 to 29 are consolidated in [25-29-second-divergent-pass.md](./25-29-second-divergent-pass.md)).
 
 ---
 
@@ -18,7 +18,7 @@ This directory contains all 87 first-principles discovery vectors across 83 doss
 
 ---
 
-## Complete Categorized Index (All 87 Vectors)
+## Complete Categorized Index (All 89 Vectors)
 
 ### I. Methodology, Computation & Adversarial Frameworks (Vectors 02, 03, 04, 05, 06, 11)
 | # | Title | Core Principle / Target | Status | Dossier |
@@ -111,7 +111,7 @@ This directory contains all 87 first-principles discovery vectors across 83 doss
 | 80 | Sub-Crossover Geometric Flashover-Quenching Lattice | $200\ \mathrm{nm}$ re-entrant dielectric overhang clamping SEEA hops $< 40\ \mathrm{eV}$ ($> 40\ \mathrm{MV/m}$ holdoff) | Live (76%) | [80-sub-crossover-flashover-quenching-lattice.md](./80-sub-crossover-flashover-quenching-lattice.md) |
 | 81 | Static Alternating-Gradient Ponderomotive Electron-Ejection Insulator | Periodic $\mathrm{SiO_2/TiO_2}$ stack generating $25.9\ \mathrm{MV/m}$ radial ponderomotive ejection ($N_{\text{hops}} \to 1$) | Live (72%) | [81-ponderomotive-trajectory-flashover-ejector.md](./81-ponderomotive-trajectory-flashover-ejector.md) |
 
-### VII. Deep-Space Biology, Cellular Longevity & Non-Invasive Medicine (Vectors 44, 45, 48, 49, 50, 51, 52, 53, 55, 62, 67, 68, 70, 71, 72, 73, 74)
+### VII. Deep-Space Biology, Cellular Longevity & Non-Invasive Medicine (Vectors 44, 45, 48, 49, 50, 51, 52, 53, 55, 62, 67, 68, 70, 71, 72, 73, 74, 88, 89)
 | # | Title | Core Principle / Target | Status | Dossier |
 | :--- | :--- | :--- | :--- | :--- |
 | 44 | Sub-THz Coherent Mitochondrial Bioenergetic Synchronizer | $0.18$ to $0.24\ \mathrm{THz}$ phase-locking suppressing Complex I superoxide leak | Live (65%) | [44-mitochondrial-sub-thz-synchronizer.md](./44-mitochondrial-sub-thz-synchronizer.md) |
@@ -131,6 +131,8 @@ This directory contains all 87 first-principles discovery vectors across 83 doss
 | 72 | Bilateral Microwave Stroke Differentiator | $20\ \mathrm{s}$ bilateral S-parameter phase subtraction separating ischemia vs hemorrhage | Live (81%) | [72-bilateral-microwave-stroke-differentiator.md](./72-bilateral-microwave-stroke-differentiator.md) |
 | 73 | Donnan-Gated Dual-Atom Electrocatalytic Wearable Kidney | Sub-nm $\mathrm{Cl}^-$ exclusion + $\mathrm{Ni_1-Fe_1-N_6}$ urea cleavage ($1.6\ \mathrm{W}$, zero water) | Live (76%) | [73-donnan-gated-electrocatalytic-wearable-kidney.md](./73-donnan-gated-electrocatalytic-wearable-kidney.md) |
 | 74 | Resonant Interfacial Shear-Decoupling of Microcalcifications | $1.25\ \mathrm{MHz}$ shear concentration unpinning arterial plaque anchors without tissue tearing | Live (73%) | [74-resonant-shear-unpinning-vascular-calcification.md](./74-resonant-shear-unpinning-vascular-calcification.md) |
+| 88 | Non-Thermal Mechanical Unjamming of Aged Glassy Cytoplasm | $10\ \mathrm{kHz}$ oscillatory shear ($\gamma_0 = 10^{-2}$) delivering $2.33\,k_B T$ to unjam $\ge 1\ \mu\mathrm{m}$ cages | Live (67%) | [88-non-thermal-cytoplasm-unjamming.md](./88-non-thermal-cytoplasm-unjamming.md) |
+| 89 | Reversible Noise-Assisted Ion-Channel Computing ($2$ to $3\,k_B T$) | $310\ \mathrm{K}$ thermal-assist barrier crossing avoiding the $687\times$ CMOS $C V^2$ voltage-margin tax | Live (72%) | [89-reversible-noise-assisted-ion-channel-computing.md](./89-reversible-noise-assisted-ion-channel-computing.md) |
 
 ### VIII. Documented Dead Hypotheses (Falsification Archive) (Vectors 56, 60, 84)
 | # | Title | Killing Blow | Status | Dossier |
