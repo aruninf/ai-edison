@@ -43,6 +43,9 @@ Before designing any device or combining known components, think like a scientis
 2. **Spot Unnoticed Natural Couplings:** Find two ordinary physical processes happening in the same place (interfaces, phase boundaries, defects, non-equilibrium gradients) that textbooks treat as uncoupled, and derive their cross-coupling.
 3. **Phenomenon First, Engineering Second:** Formulate the unnoticed natural phenomenon and its falsifiable signature before proposing any hardware.
 
+### Phase 0.5: Cross-Domain Synthesis (Two-Specialist Collision)
+A single isolated effect rarely produces a complete breakthrough. Collide two discoveries from **unrelated physical domains** (e.g., Non-Equilibrium Bio-Physics + Phonon-Bandgap Chemistry) so that one domain's mechanism resolves the other domain's physical bottleneck, then run the merged concept through Phases 1 to 8.
+
 ### Phase 1: Deconstruction
 Strip the problem to the bare physical requirement. Mark all inherited assumptions as **necessary / inherited / decorative**. Discard decorative and inherited constraints.
 

@@ -8,6 +8,7 @@ Historically, foundational breakthroughs (such as fire, gravity, electricity, an
 
 This repository therefore separates **phenomenon discovery** from **device engineering**:
 0. **Unnoticed-Reality & Dropped-Term Audit (Before Device Design):** Identify what standard textbook approximations discard (higher-order cross-couplings, non-equilibrium fluctuations, boundary asymmetries, geometric phases, or neglected transient regimes) and ask what physical law or natural effect lives inside those dropped terms.
+0.5. **Cross-Domain Synthesis (Two-Specialist Collision):** A single isolated discovery rarely unlocks a complete breakthrough. Pair two distinct unnoticed phenomena from **unrelated physical domains** (for example, Non-Equilibrium Bio-Physics + Non-Equipartition Chemistry, or Phononic Bandgap Physics + Fluid Rheology) so one domain's output supplies the exact missing constraint of the other.
 1. **Broad Domain Agnosticism:** The AI Edison framework applies to any inventive problem or natural phenomenon that can be modeled: novel materials, chemical catalysts, alternative thermodynamic cycles, kinetic mechanisms, or computing substrates.
 2. **First-Principles Constraints:** Every simulation is strictly bound by fundamental physical laws:
    * Mass and Energy Conservation ($\sum \dot{E}_{in} = \sum \dot{E}_{out} + \frac{dE_{sys}}{dt}$)
