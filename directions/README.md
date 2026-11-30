@@ -1,6 +1,6 @@
-# Master Vector Catalog (Vectors 01 to 89)
+# Master Vector Catalog (Vectors 01 to 90)
 
-This directory contains all 89 first-principles discovery vectors across 85 dossier files (Vectors 25 to 29 are consolidated in [25-29-second-divergent-pass.md](./25-29-second-divergent-pass.md)).
+This directory contains all 90 first-principles discovery vectors across 86 dossier files (Vectors 25 to 29 are consolidated in [25-29-second-divergent-pass.md](./25-29-second-divergent-pass.md)).
 
 ---
 
@@ -18,7 +18,7 @@ This directory contains all 89 first-principles discovery vectors across 85 doss
 
 ---
 
-## Complete Categorized Index (All 89 Vectors)
+## Complete Categorized Index (All 90 Vectors)
 
 ### I. Methodology, Computation & Adversarial Frameworks (Vectors 02, 03, 04, 05, 06, 11)
 | # | Title | Core Principle / Target | Status | Dossier |
@@ -68,7 +68,7 @@ This directory contains all 89 first-principles discovery vectors across 85 doss
 | 86 | Strain-Curvature Transverse Flexo-Thermal Coupling | Dropped $\nabla^2\mathbf{u}$ heat-stress cross-term bending phonon flux in curved $\mathrm{SrTiO_3}$ nanobeams | Live (66%) | [86-strain-curvature-flexo-thermal-coupling.md](./86-strain-curvature-flexo-thermal-coupling.md) |
 | 87 | Band-Filtered Stochastic-Resonance Logic | Phase 0.5 collision: $2.5\,k_B T$ Kramers switch inside a $0.5\ \mathrm{THz}$ phononic bandgap ($3,403\times$ lower $C V^2$) | Live (64%) | [87-band-filtered-stochastic-resonance-logic.md](./87-band-filtered-stochastic-resonance-logic.md) |
 
-### IV. Fluidics, Hydrostatics & Desalination / Drying (Vectors 15, 19, 26, 27, 35, 36, 38, 41, 69, 82)
+### IV. Fluidics, Hydrostatics & Desalination / Drying (Vectors 15, 19, 26, 27, 35, 36, 38, 41, 69, 82, 90)
 | # | Title | Core Principle / Target | Status | Dossier |
 | :--- | :--- | :--- | :--- | :--- |
 | 15 | Toroidal Liquid-Bearing Surfaces | Recirculating trapped vortices cutting hydrodynamic skin-friction drag | Live | [15-toroidal-liquid-bearing-surfaces.md](./15-toroidal-liquid-bearing-surfaces.md) |
@@ -81,6 +81,7 @@ This directory contains all 89 first-principles discovery vectors across 85 doss
 | 41 | Abiotic Flexoelectric Viscosity-Inversion Metamaterial | Strain-gradient electric fields lowering effective interfacial fluid viscosity | Live (70%) | [41-flexoelectric-viscosity-inversion.md](./41-flexoelectric-viscosity-inversion.md) |
 | 69 | Capillary Multi-Stage Latent-Heat Desalinator | 10-stage passive solar distiller ($42.5\ \mathrm{L/(m^2\cdot day)}$, zero electricity) | Live (82%) | [69-capillary-multistage-latent-heat-desalinator.md](./69-capillary-multistage-latent-heat-desalinator.md) |
 | 82 | Phase-Inverting Cavitation-Jet-Reversing Titanium Cladding | Rigid $10\ \mu\mathrm{m}$ Ti skin over $350\ \mu\mathrm{m}$ cavities ($R = -0.91$) reversing cavitation jets away from blades | Live (75%) | [82-cavitation-jet-reversing-titanium-metamaterial.md](./82-cavitation-jet-reversing-titanium-metamaterial.md) |
+| 90 | Wall-Localized Plug-Flow Inversion | Spatially selective $12.7\ \mu\mathrm{m}$ DEP wall-sheath alignment cutting laminar $\Delta P$ without turbulence | Live (71%) | [90-wall-localized-plug-flow-inversion.md](./90-wall-localized-plug-flow-inversion.md) |
 
 ### V. Ambient Energy, Electrochemistry & Planetary Carbon/Nitrogen/H2 (Vectors 01, 07, 13, 14, 17, 33, 34, 39, 54, 59, 61, 63, 65, 66)
 | # | Title | Core Principle / Target | Status | Dossier |
