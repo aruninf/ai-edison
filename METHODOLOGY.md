@@ -4,9 +4,11 @@ This document defines the formal scientific principles, simulation standards, hy
 
 ## 1. The Universal In Silico Discovery Standard
 
-Historically, an inventor proposed a single hypothesis, manually synthesized a material or fabricated a device, and tested it serially. This trial-and-error loop is replaced by automated computational search across 10,000+ virtual trials:
+Historically, foundational breakthroughs (such as fire, gravity, electricity, and X-rays) did not begin by designing a gadget. They began by noticing an **unexplained natural coupling, symmetry break, or hidden invariant** that already existed in nature everywhere, yet was ignored or averaged out by convention.
 
-1. **Broad Domain Agnosticism:** The AI Edison framework applies to any inventive problem that can be simulated: novel materials, chemical catalysts, alternative thermodynamic cycles, kinetic mechanisms, or computing substrates.
+This repository therefore separates **phenomenon discovery** from **device engineering**:
+0. **Unnoticed-Reality & Dropped-Term Audit (Before Device Design):** Identify what standard textbook approximations discard (higher-order cross-couplings, non-equilibrium fluctuations, boundary asymmetries, geometric phases, or neglected transient regimes) and ask what physical law or natural effect lives inside those dropped terms.
+1. **Broad Domain Agnosticism:** The AI Edison framework applies to any inventive problem or natural phenomenon that can be modeled: novel materials, chemical catalysts, alternative thermodynamic cycles, kinetic mechanisms, or computing substrates.
 2. **First-Principles Constraints:** Every simulation is strictly bound by fundamental physical laws:
    * Mass and Energy Conservation ($\sum \dot{E}_{in} = \sum \dot{E}_{out} + \frac{dE_{sys}}{dt}$)
    * Momentum Conservation ($\sum \mathbf{F} = \frac{d\mathbf{p}}{dt}$)

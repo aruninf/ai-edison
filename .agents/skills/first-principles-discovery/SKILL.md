@@ -35,7 +35,13 @@ Activate this skill when:
    * **Numeric confidence:** Confidence is an integer percentage with a one-line factual basis, never a vague adjective.
 4. **Style gates:** Zero emojis anywhere. No em-dashes or en-dashes; use hyphens (-), colons (:), commas (,), or parentheses.
 
-## The 8-Phase Discovery Execution Pipeline
+## The Discovery Execution Pipeline
+
+### Phase 0: Unnoticed-Reality & Dropped-Term Audit (Scientist Mode)
+Before designing any device or combining known components, think like a scientist noticing an overlooked natural law (the way fire or gravity existed long before anyone named or harnessed them):
+1. **Audit Dropped Terms:** Inspect what standard textbook equations discard ("neglect higher-order coupling", "assume linear", "assume isotropic", "average over fluctuations"). Ask what real physical effect lives inside the dropped term.
+2. **Spot Unnoticed Natural Couplings:** Find two ordinary physical processes happening in the same place (interfaces, phase boundaries, defects, non-equilibrium gradients) that textbooks treat as uncoupled, and derive their cross-coupling.
+3. **Phenomenon First, Engineering Second:** Formulate the unnoticed natural phenomenon and its falsifiable signature before proposing any hardware.
 
 ### Phase 1: Deconstruction
 Strip the problem to the bare physical requirement. Mark all inherited assumptions as **necessary / inherited / decorative**. Discard decorative and inherited constraints.

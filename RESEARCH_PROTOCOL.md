@@ -61,6 +61,12 @@ Not every challenge yields novelty. If independent derivation lands on the known
 
 ## DISCOVERY METHOD
 
+### Phase 0: Unnoticed-Reality & Dropped-Term Audit (Scientist Mode, Before Engineering)
+Do not start by trying to invent a gadget or combine two commercial devices. Think like a physicist noticing fire or gravity for the first time:
+1. **Audit the Dropped Terms:** Every classical textbook equation hides simplifying assumptions ("neglect cross-coupling", "assume linear response", "assume isotropic bulk", "average over fluctuations", "steady-state limit"). Ask: *what physical phenomenon lives inside the neglected term when that assumption fails?*
+2. **Look for Unnoticed Natural Couplings:** Identify two everyday physical processes occurring simultaneously in nature (at interfaces, phase boundaries, thermal gradients, crystal defects, or biological membranes) that standard models treat as independent, and test whether they are secretly coupled.
+3. **Discover the Law First, Device Second:** State the unnoticed physical mechanism or scaling law on its own terms before asking what engineering application it enables.
+
 ### Phase 1: Deconstruction
 Strip the problem to the requirement. List every assumption you carried in and mark each: **necessary / inherited / decorative**. Delete the decorative ones. Identify what is physically required to satisfy the requirement versus what is merely customary.
 
