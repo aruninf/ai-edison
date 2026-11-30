@@ -1,6 +1,6 @@
-# Master Vector Catalog (Vectors 01 to 83)
+# Master Vector Catalog (Vectors 01 to 84)
 
-This directory contains all 83 first-principles discovery vectors across 79 dossier files (Vectors 25 to 29 are consolidated in [25-29-second-divergent-pass.md](./25-29-second-divergent-pass.md)).
+This directory contains all 84 first-principles discovery vectors across 80 dossier files (Vectors 25 to 29 are consolidated in [25-29-second-divergent-pass.md](./25-29-second-divergent-pass.md)).
 
 ---
 
@@ -18,7 +18,7 @@ This directory contains all 83 first-principles discovery vectors across 79 doss
 
 ---
 
-## Complete Categorized Index (All 83 Vectors)
+## Complete Categorized Index (All 84 Vectors)
 
 ### I. Methodology, Computation & Adversarial Frameworks (Vectors 02, 03, 04, 05, 06, 11)
 | # | Title | Core Principle / Target | Status | Dossier |
@@ -129,10 +129,11 @@ This directory contains all 83 first-principles discovery vectors across 79 doss
 | 73 | Donnan-Gated Dual-Atom Electrocatalytic Wearable Kidney | Sub-nm $\mathrm{Cl}^-$ exclusion + $\mathrm{Ni_1-Fe_1-N_6}$ urea cleavage ($1.6\ \mathrm{W}$, zero water) | Live (76%) | [73-donnan-gated-electrocatalytic-wearable-kidney.md](./73-donnan-gated-electrocatalytic-wearable-kidney.md) |
 | 74 | Resonant Interfacial Shear-Decoupling of Microcalcifications | $1.25\ \mathrm{MHz}$ shear concentration unpinning arterial plaque anchors without tissue tearing | Live (73%) | [74-resonant-shear-unpinning-vascular-calcification.md](./74-resonant-shear-unpinning-vascular-calcification.md) |
 
-### VIII. Documented Dead Hypotheses (Falsification Archive) (Vectors 56, 60)
+### VIII. Documented Dead Hypotheses (Falsification Archive) (Vectors 56, 60, 84)
 | # | Title | Killing Blow | Status | Dossier |
 | :--- | :--- | :--- | :--- | :--- |
 | 56 | Hot-Carrier Extraction Beyond Shockley-Queisser | Detailed balance + $1$ to $10\ \mathrm{ps}$ thermalization vs $100\ \mathrm{ps}$ collection | Dead (2%) | [56-hot-carrier-extraction-dead.md](./56-hot-carrier-extraction-dead.md) |
 | 60 | Magnetic Scale Prevention | Magneton energy at $1.2\ \mathrm{T}$ is $10^{-4}$ of the $152\ kT$ hydration barrier | Dead (3%) | [60-magnetic-scale-prevention-dead.md](./60-magnetic-scale-prevention-dead.md) |
+| 84 | Kelvin-Meniscus Nanoporous Isotope Fractionator | $0.134\%$ Kelvin curvature shift at $r = 1.5\ \mathrm{nm}$ is $117\times$ weaker than bulk $298\ \mathrm{K}$ evaporation | Dead (2%) | [84-kelvin-meniscus-isotope-fractionator-dead.md](./84-kelvin-meniscus-isotope-fractionator-dead.md) |
 
 *Note: Additional killed sub-hypotheses are preserved inside [20-dislocation-latent-heat-capacitors.md](./20-dislocation-latent-heat-capacitors.md) (dislocation-core latent heat, killed at $0.055\ \mathrm{kJ/kg}$) and [25-29-second-divergent-pass.md](./25-29-second-divergent-pass.md) (8 killed candidates including ferrofluid intensifier, passive electret levitation, and streaming-potential $100\ \mathrm{kV}$ source).*
