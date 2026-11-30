@@ -1,6 +1,6 @@
-# Master Vector Catalog (Vectors 01 to 82)
+# Master Vector Catalog (Vectors 01 to 83)
 
-This directory contains all 82 first-principles discovery vectors across 78 dossier files (Vectors 25 to 29 are consolidated in [25-29-second-divergent-pass.md](./25-29-second-divergent-pass.md)).
+This directory contains all 83 first-principles discovery vectors across 79 dossier files (Vectors 25 to 29 are consolidated in [25-29-second-divergent-pass.md](./25-29-second-divergent-pass.md)).
 
 ---
 
@@ -18,7 +18,7 @@ This directory contains all 82 first-principles discovery vectors across 78 doss
 
 ---
 
-## Complete Categorized Index (All 82 Vectors)
+## Complete Categorized Index (All 83 Vectors)
 
 ### I. Methodology, Computation & Adversarial Frameworks (Vectors 02, 03, 04, 05, 06, 11)
 | # | Title | Core Principle / Target | Status | Dossier |
@@ -48,7 +48,7 @@ This directory contains all 82 first-principles discovery vectors across 78 doss
 | 78 | Sub-Wavelength Monolithic Acoustic-Mechanical Impedance Transformer | Area-lever transformer achieving $89.63\%$ mean water-air transmission ($2$ to $30\ \mathrm{kHz}$); EXP-011 | Virtual-Validated (75%) | [78-acoustic-mechanical-impedance-transformer.md](./78-acoustic-mechanical-impedance-transformer.md) |
 | 79 | Passive Diurnal-Thermal Snap-Anvil Dust-Ejection Lattice | Transparent $\Delta T$ snap-anvil generating $466,796\,g$ median impulse to eject $0.35\ \mu\mathrm{m}$ dust; EXP-012 | Virtual-Validated (77%) | [79-diurnal-thermal-snap-anvil-dust-ejection.md](./79-diurnal-thermal-snap-anvil-dust-ejection.md) |
 
-### III. Thermal Physics, Phase-Change & Phononic Engineering (Vectors 10, 20, 21, 25, 28, 31, 40, 57, 58, 64, 76, 77)
+### III. Thermal Physics, Phase-Change & Phononic Engineering (Vectors 10, 20, 21, 25, 28, 31, 40, 57, 58, 64, 76, 77, 83)
 | # | Title | Core Principle / Target | Status | Dossier |
 | :--- | :--- | :--- | :--- | :--- |
 | 10 | Topological Entropic Refrigeration | Fluid-free solid-state cooling via reversible macromolecular knot uncoiling | Live | [10-topological-entropic-refrigeration.md](./10-topological-entropic-refrigeration.md) |
@@ -63,6 +63,7 @@ This directory contains all 82 first-principles discovery vectors across 78 doss
 | 64 | Phonon-Polariton Ballistic Heat Shunt | Lateral SPhP heat spreading at $1.27 \times 10^6\ \mathrm{m/s}$ on 3D AI chips | Live (73%) | [64-phonon-polariton-ballistic-heat-shunt.md](./64-phonon-polariton-ballistic-heat-shunt.md) |
 | 76 | Chiral Phononic Flat-Band Thermal Super-Insulator | Bypasses Cahill-Pohl limit ($k_{\text{eff}} = 0.00062\ \mathrm{W/(m\cdot K)}$ in open air) | Live (74%) | [76-chiral-phononic-flat-band-super-insulator.md](./76-chiral-phononic-flat-band-super-insulator.md) |
 | 77 | Self-Synchronized Thermo-Acoustic Vapor-Jet Diode Lattice | Breaks Kutateladze-Zuber CHF ($15.42\ \mathrm{MW/m^2}$ median, $33.78\ \mathrm{MW/m^2}$ peak); EXP-010 | Virtual-Validated (71%) | [77-thermo-acoustic-vapor-jet-chf-lattice.md](./77-thermo-acoustic-vapor-jet-chf-lattice.md) |
+| 83 | Load-Bypassing Snap-Retracting Vacuum-Gap Thermal Firewall | Passive $0.44\ \mathrm{ms}$ thermal-runaway breaker ($572.8\times$ median ratio under $200\ \mathrm{kPa}$); EXP-013 | Virtual-Validated (74%) | [83-snap-retracting-vacuum-thermal-firewall.md](./83-snap-retracting-vacuum-thermal-firewall.md) |
 
 ### IV. Fluidics, Hydrostatics & Desalination / Drying (Vectors 15, 19, 26, 27, 35, 36, 38, 41, 69, 82)
 | # | Title | Core Principle / Target | Status | Dossier |
