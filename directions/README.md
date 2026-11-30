@@ -1,6 +1,6 @@
-# Master Vector Catalog (Vectors 01 to 91)
+# Master Vector Catalog (Vectors 01 to 92)
 
-This directory contains all 91 first-principles discovery vectors across 87 dossier files (Vectors 25 to 29 are consolidated in [25-29-second-divergent-pass.md](./25-29-second-divergent-pass.md)).
+This directory contains all 92 first-principles discovery vectors across 88 dossier files (Vectors 25 to 29 are consolidated in [25-29-second-divergent-pass.md](./25-29-second-divergent-pass.md)).
 
 ---
 
@@ -18,7 +18,7 @@ This directory contains all 91 first-principles discovery vectors across 87 doss
 
 ---
 
-## Complete Categorized Index (All 91 Vectors)
+## Complete Categorized Index (All 92 Vectors)
 
 ### I. Methodology, Computation & Adversarial Frameworks (Vectors 02, 03, 04, 05, 06, 11)
 | # | Title | Core Principle / Target | Status | Dossier |
@@ -84,7 +84,7 @@ This directory contains all 91 first-principles discovery vectors across 87 doss
 | 82 | Phase-Inverting Cavitation-Jet-Reversing Titanium Cladding | Rigid $10\ \mu\mathrm{m}$ Ti skin over $350\ \mu\mathrm{m}$ cavities ($R = -0.91$) reversing cavitation jets away from blades | Live (75%) | [82-cavitation-jet-reversing-titanium-metamaterial.md](./82-cavitation-jet-reversing-titanium-metamaterial.md) |
 | 90 | Wall-Localized Plug-Flow Inversion | Spatially selective $12.7\ \mu\mathrm{m}$ DEP wall-sheath alignment ($1.474\times$ median flow gain); EXP-015 | Virtual-Validated (71%) | [90-wall-localized-plug-flow-inversion.md](./90-wall-localized-plug-flow-inversion.md) |
 
-### V. Ambient Energy, Electrochemistry & Planetary Carbon/Nitrogen/H2 (Vectors 01, 07, 13, 14, 17, 33, 34, 39, 54, 59, 61, 63, 65, 66)
+### V. Ambient Energy, Electrochemistry & Planetary Carbon/Nitrogen/H2 (Vectors 01, 07, 13, 14, 17, 33, 34, 39, 54, 59, 61, 63, 65, 66, 92)
 | # | Title | Core Principle / Target | Status | Dossier |
 | :--- | :--- | :--- | :--- | :--- |
 | 01 | Environmental-Gradient Machines | Thermomagnetic cantilever harvesting $\Delta T \le 3\ \mathrm{K}$ drafts (EXP-001) | In-Simulation | [01-environmental-gradient-machines.md](./01-environmental-gradient-machines.md) |
@@ -99,6 +99,7 @@ This directory contains all 91 first-principles discovery vectors across 87 doss
 | 59 | The Air-Handler Ceiling on Direct Air Capture | $2.3\ \mathrm{mm}$ parallel-plate contactor cutting fan work to $0.09\ \mathrm{GJ/t\ CO_2}$ | Live (72%) | [59-air-handler-ceiling-direct-air-capture.md](./59-air-handler-ceiling-direct-air-capture.md) |
 | 61 | Monolithic Chiral-Topological Spin-Gated Water Engine | Chiral $CoSi$ Weyl anode breaking OER Sabatier floor ($39.3\ \mathrm{kWh/kg\ H_2}$) | Live (76%) | [61-chiral-topological-spin-gated-water-engine.md](./61-chiral-topological-spin-gated-water-engine.md) |
 | 63 | Acoustically Pinned Dislocation-Creep Freeze | $120\ \mathrm{MHz}$ shear acoustic pinning enabling $\ge 40\ \mathrm{mA/cm^2}$ dendrite-free Li charging | Live (74%) | [63-acoustically-pinned-dislocation-creep-freeze.md](./63-acoustically-pinned-dislocation-creep-freeze.md) |
+| 92 | Abiotic Rate-Promoting Nano-Dimer Catalysis | $0.25\ \mathrm{THz}$ coherent $\pm 0.20\ \mathrm{\AA}$ gap compression lowering $\Delta G^\ddagger$ ($67.2\times$ to $2,815\times$ boost) | Live (65%) | [92-abiotic-rate-promoting-nano-dimer-catalysis.md](./92-abiotic-rate-promoting-nano-dimer-catalysis.md) |
 | 65 | Anharmonic Phonon-Rectified Solid-State Isotope Sieve | $15.85\ \mathrm{THz}$ drive separating $^6\mathrm{Li}/^7\mathrm{Li}$ ($\alpha \ge 6.55$) without mercury | Live (75%) | [65-anharmonic-phonon-rectified-isotope-sieve.md](./65-anharmonic-phonon-rectified-isotope-sieve.md) |
 | 66 | Supramolecular Desolvation Thermogalvanic Harvester | Host-guest desolvation amplifying Seebeck to $10.88\ \mathrm{mV/K}$ ($14.8\ \mathrm{W/m^2}$ at $3\ \mathrm{K}$) | Live (73%) | [66-supramolecular-desolvation-thermogalvanic-harvester.md](./66-supramolecular-desolvation-thermogalvanic-harvester.md) |
 
