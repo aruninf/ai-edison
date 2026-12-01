@@ -1,6 +1,6 @@
-# Master Vector Catalog (Vectors 01 to 95)
+# Master Vector Catalog (Vectors 01 to 96)
 
-This directory contains all 95 first-principles discovery vectors across 91 dossier files (Vectors 25 to 29 are consolidated in [25-29-second-divergent-pass.md](./25-29-second-divergent-pass.md)).
+This directory contains all 96 first-principles discovery vectors across 92 dossier files (Vectors 25 to 29 are consolidated in [25-29-second-divergent-pass.md](./25-29-second-divergent-pass.md)).
 
 ---
 
@@ -116,6 +116,7 @@ This directory contains all 95 first-principles discovery vectors across 91 doss
 | 47 | Sub-Debye Topological Electrostatic Conduit | Chiral ferroelectric domain-wall solitons projecting fields $> 6\lambda_D$ in electrolytes | Live (70%) | [47-sub-debye-electrostatic-conduit.md](./47-sub-debye-electrostatic-conduit.md) |
 | 80 | Sub-Crossover Geometric Flashover-Quenching Lattice | $200\ \mathrm{nm}$ re-entrant dielectric overhang clamping SEEA hops $< 40\ \mathrm{eV}$ ($> 40\ \mathrm{MV/m}$ holdoff) | Live (76%) | [80-sub-crossover-flashover-quenching-lattice.md](./80-sub-crossover-flashover-quenching-lattice.md) |
 | 81 | Static Alternating-Gradient Ponderomotive Electron-Ejection Insulator | Periodic $\mathrm{SiO_2/TiO_2}$ stack generating $25.9\ \mathrm{MV/m}$ radial ponderomotive ejection ($N_{\text{hops}} \to 1$) | Live (72%) | [81-ponderomotive-trajectory-flashover-ejector.md](./81-ponderomotive-trajectory-flashover-ejector.md) |
+| 96 | Retarded-Dipole Nonlinear-Dielectric Impulse Engine | Speculation-license probe: $692\ \mathrm{MHz}$ retarded near-field ($629\ \mu\mathrm{N}$) vs $P/c$ ($0.284\ \mu\mathrm{N}$); EXP-019 | Speculative (8%) | [96-retarded-dipole-vacuum-impulse-engine.md](./96-retarded-dipole-vacuum-impulse-engine.md) |
 
 ### VII. Deep-Space Biology, Cellular Longevity & Non-Invasive Medicine (Vectors 44, 45, 48, 49, 50, 51, 52, 53, 55, 62, 67, 68, 70, 71, 72, 73, 74, 88, 89)
 | # | Title | Core Principle / Target | Status | Dossier |
