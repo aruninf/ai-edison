@@ -1,6 +1,6 @@
-# Master Vector Catalog (Vectors 01 to 94)
+# Master Vector Catalog (Vectors 01 to 95)
 
-This directory contains all 94 first-principles discovery vectors across 90 dossier files (Vectors 25 to 29 are consolidated in [25-29-second-divergent-pass.md](./25-29-second-divergent-pass.md)).
+This directory contains all 95 first-principles discovery vectors across 91 dossier files (Vectors 25 to 29 are consolidated in [25-29-second-divergent-pass.md](./25-29-second-divergent-pass.md)).
 
 ---
 
@@ -102,6 +102,7 @@ This directory contains all 94 first-principles discovery vectors across 90 doss
 | 61 | Monolithic Chiral-Topological Spin-Gated Water Engine | Chiral $CoSi$ Weyl anode breaking OER Sabatier floor ($39.3\ \mathrm{kWh/kg\ H_2}$) | Live (76%) | [61-chiral-topological-spin-gated-water-engine.md](./61-chiral-topological-spin-gated-water-engine.md) |
 | 63 | Acoustically Pinned Dislocation-Creep Freeze | $120\ \mathrm{MHz}$ shear acoustic pinning enabling $\ge 40\ \mathrm{mA/cm^2}$ dendrite-free Li charging | Live (74%) | [63-acoustically-pinned-dislocation-creep-freeze.md](./63-acoustically-pinned-dislocation-creep-freeze.md) |
 | 92 | Abiotic Rate-Promoting Nano-Dimer Catalysis | $0.25\ \mathrm{THz}$ coherent $\pm 0.20\ \mathrm{\AA}$ gap compression lowering $\Delta G^\ddagger$ ($67.2\times$ to $2,815\times$ boost) | Live (65%) | [92-abiotic-rate-promoting-nano-dimer-catalysis.md](./92-abiotic-rate-promoting-nano-dimer-catalysis.md) |
+| 95 | Ferroelectric-Nematic Dielectric-Curie Kinetic Engine | Magnet-free $N_F \to N$ polarization drop ($\Delta P_s E = 134.1\ \mathrm{kPa}$) yielding $222.9\ \mathrm{W/L}$ at $\Delta T = 32.8\ \mathrm{K}$; EXP-018 | Wounded (61%) | [95-ferroelectric-nematic-curie-engine.md](./95-ferroelectric-nematic-curie-engine.md) |
 | 65 | Anharmonic Phonon-Rectified Solid-State Isotope Sieve | $15.85\ \mathrm{THz}$ drive separating $^6\mathrm{Li}/^7\mathrm{Li}$ ($\alpha \ge 6.55$) without mercury | Live (75%) | [65-anharmonic-phonon-rectified-isotope-sieve.md](./65-anharmonic-phonon-rectified-isotope-sieve.md) |
 | 66 | Supramolecular Desolvation Thermogalvanic Harvester | Host-guest desolvation amplifying Seebeck to $10.88\ \mathrm{mV/K}$ ($14.8\ \mathrm{W/m^2}$ at $3\ \mathrm{K}$) | Live (73%) | [66-supramolecular-desolvation-thermogalvanic-harvester.md](./66-supramolecular-desolvation-thermogalvanic-harvester.md) |
 
