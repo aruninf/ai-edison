@@ -1,6 +1,6 @@
-# Master Vector Catalog (Vectors 01 to 92)
+# Master Vector Catalog (Vectors 01 to 93)
 
-This directory contains all 92 first-principles discovery vectors across 88 dossier files (Vectors 25 to 29 are consolidated in [25-29-second-divergent-pass.md](./25-29-second-divergent-pass.md)).
+This directory contains all 93 first-principles discovery vectors across 89 dossier files (Vectors 25 to 29 are consolidated in [25-29-second-divergent-pass.md](./25-29-second-divergent-pass.md)).
 
 ---
 
@@ -83,6 +83,7 @@ This directory contains all 92 first-principles discovery vectors across 88 doss
 | 69 | Capillary Multi-Stage Latent-Heat Desalinator | 10-stage passive solar distiller ($42.5\ \mathrm{L/(m^2\cdot day)}$, zero electricity) | Live (82%) | [69-capillary-multistage-latent-heat-desalinator.md](./69-capillary-multistage-latent-heat-desalinator.md) |
 | 82 | Phase-Inverting Cavitation-Jet-Reversing Titanium Cladding | Rigid $10\ \mu\mathrm{m}$ Ti skin over $350\ \mu\mathrm{m}$ cavities ($R = -0.91$) reversing cavitation jets away from blades | Live (75%) | [82-cavitation-jet-reversing-titanium-metamaterial.md](./82-cavitation-jet-reversing-titanium-metamaterial.md) |
 | 90 | Wall-Localized Plug-Flow Inversion | Spatially selective $12.7\ \mu\mathrm{m}$ DEP wall-sheath alignment ($1.474\times$ median flow gain); EXP-015 | Virtual-Validated (71%) | [90-wall-localized-plug-flow-inversion.md](./90-wall-localized-plug-flow-inversion.md) |
+| 93 | Kinetic-Desolvation-Gated Asymmetric Nanopore Ratchet | $28.4\ \mathrm{MHz}$ zero-DC pulse exploiting $800\times$ $\mathrm{Li}^+/\mathrm{Mg}^{2+}$ water-exchange gap ($1,174\times$ median selectivity); EXP-016 | Virtual-Validated (68%) | [93-kinetic-desolvation-nanopore-ratchet.md](./93-kinetic-desolvation-nanopore-ratchet.md) |
 
 ### V. Ambient Energy, Electrochemistry & Planetary Carbon/Nitrogen/H2 (Vectors 01, 07, 13, 14, 17, 33, 34, 39, 54, 59, 61, 63, 65, 66, 92)
 | # | Title | Core Principle / Target | Status | Dossier |
