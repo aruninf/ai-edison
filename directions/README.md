@@ -1,6 +1,6 @@
-# Master Vector Catalog (Vectors 01 to 96)
+# Master Vector Catalog (Vectors 01 to 97)
 
-This directory contains all 96 first-principles discovery vectors across 92 dossier files (Vectors 25 to 29 are consolidated in [25-29-second-divergent-pass.md](./25-29-second-divergent-pass.md)).
+This directory contains all 97 first-principles discovery vectors across 93 dossier files (Vectors 25 to 29 are consolidated in [25-29-second-divergent-pass.md](./25-29-second-divergent-pass.md)).
 
 ---
 
@@ -84,6 +84,7 @@ This directory contains all 96 first-principles discovery vectors across 92 doss
 | 82 | Phase-Inverting Cavitation-Jet-Reversing Titanium Cladding | Rigid $10\ \mu\mathrm{m}$ Ti skin over $350\ \mu\mathrm{m}$ cavities ($R = -0.91$) reversing cavitation jets away from blades | Live (75%) | [82-cavitation-jet-reversing-titanium-metamaterial.md](./82-cavitation-jet-reversing-titanium-metamaterial.md) |
 | 90 | Wall-Localized Plug-Flow Inversion | Spatially selective $12.7\ \mu\mathrm{m}$ DEP wall-sheath alignment ($1.474\times$ median flow gain); EXP-015 | Virtual-Validated (71%) | [90-wall-localized-plug-flow-inversion.md](./90-wall-localized-plug-flow-inversion.md) |
 | 93 | Kinetic-Desolvation-Gated Asymmetric Nanopore Ratchet | $28.4\ \mathrm{MHz}$ zero-DC pulse exploiting $800\times$ $\mathrm{Li}^+/\mathrm{Mg}^{2+}$ water-exchange gap ($1,174\times$ median selectivity); EXP-016 | Virtual-Validated (68%) | [93-kinetic-desolvation-nanopore-ratchet.md](./93-kinetic-desolvation-nanopore-ratchet.md) |
+| 97 | Steric-Excluded Current-Funneled Pinhole Self-Sealing | $1.34\ \mathrm{nm}$ bulky monomer electropolymerizes only inside $>1.34\ \mathrm{nm}$ pinholes ($15.5\times \to 680.4\times$ recovery); EXP-020 | Virtual-Validated (72%) | [97-steric-excluded-self-sealing-membrane.md](./97-steric-excluded-self-sealing-membrane.md) |
 | 94 | Minnaert-Resonant Cassie-Baxter Plastron Cavitation | $0.42\ \mathrm{MHz}$, $56\ \mathrm{kPa}$ resonant collapse of $8.5\ \mu\mathrm{m}$ air menisci cleaving adsorbed PFAS ($0.43\ \mathrm{kWh/m^3}$); EXP-017 | Wounded (58%) | [94-plastron-cavitation-pfas-cleavage.md](./94-plastron-cavitation-pfas-cleavage.md) |
 
 ### V. Ambient Energy, Electrochemistry & Planetary Carbon/Nitrogen/H2 (Vectors 01, 07, 13, 14, 17, 33, 34, 39, 54, 59, 61, 63, 65, 66, 92)
