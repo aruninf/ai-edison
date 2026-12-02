@@ -23,6 +23,7 @@ This directory stores all active, validated, and falsified experimental logs acr
 | **EXP-20261130-013** | Load-Bypassing Snap-Retracting Vacuum-Gap Thermal Firewall (LBSR-VTF) | Vector 83 & 06 | Virtual-Validated | 2026-11-30 | [EXP-013 Dossier](EXP-20261130-013-snap-retracting-thermal-firewall.md) & [10,000-Trial Sweep](simulations/exp013_thermal_firewall_sweep.py) |
 | **EXP-20261130-014** | Abiotic Physical Eligibility-Trace Selection | Vector 91 & 06 | Virtual-Validated | 2026-11-30 | [EXP-014 Dossier](EXP-20261130-014-eligibility-trace-selection.md) & [10,000-Trial Sweep](simulations/exp014_eligibility_trace_sweep.py) |
 | **EXP-20261130-015** | Wall-Localized Plug-Flow Inversion (h-BN DEP Sheath) | Vector 90 & 06 | Virtual-Validated | 2026-11-30 | [EXP-015 Dossier](EXP-20261130-015-plug-flow-inversion.md) & [10,000-Trial Sweep](simulations/exp015_plug_flow_inversion_sweep.py) |
+| **EXP-20261202-021** | Sub-Corona Dielectrophoretic Harp Fog & Mist Harvester | Vector 98 & 06 | Virtual-Validated | 2026-12-02 | [EXP-021 Dossier](EXP-20261202-021-dielectrophoretic-harp-harvester.md) & [10,000-Trial Sweep](simulations/exp021_dielectrophoretic_harp_fog_sweep.py) |
 
 ---
 

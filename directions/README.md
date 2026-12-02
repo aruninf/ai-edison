@@ -1,6 +1,6 @@
-# Master Vector Catalog (Vectors 01 to 97)
+# Master Vector Catalog (Vectors 01 to 98)
 
-This directory contains all 97 first-principles discovery vectors across 93 dossier files (Vectors 25 to 29 are consolidated in [25-29-second-divergent-pass.md](./25-29-second-divergent-pass.md)).
+This directory contains all 98 first-principles discovery vectors across 94 dossier files (Vectors 25 to 29 are consolidated in [25-29-second-divergent-pass.md](./25-29-second-divergent-pass.md)).
 
 ---
 
@@ -69,7 +69,7 @@ This directory contains all 97 first-principles discovery vectors across 93 doss
 | 86 | Strain-Curvature Transverse Flexo-Thermal Coupling | Dropped $\nabla^2\mathbf{u}$ heat-stress cross-term bending phonon flux in curved $\mathrm{SrTiO_3}$ nanobeams | Live (66%) | [86-strain-curvature-flexo-thermal-coupling.md](./86-strain-curvature-flexo-thermal-coupling.md) |
 | 87 | Band-Filtered Stochastic-Resonance Logic | Phase 0.5 collision: $2.5\,k_B T$ Kramers switch inside a $0.5\ \mathrm{THz}$ phononic bandgap ($3,403\times$ lower $C V^2$) | Live (64%) | [87-band-filtered-stochastic-resonance-logic.md](./87-band-filtered-stochastic-resonance-logic.md) |
 
-### IV. Fluidics, Hydrostatics & Desalination / Drying (Vectors 15, 19, 26, 27, 35, 36, 38, 41, 69, 82, 90)
+### IV. Fluidics, Hydrostatics & Desalination / Drying (Vectors 15, 19, 26, 27, 35, 36, 38, 41, 69, 82, 90, 93, 94, 97, 98)
 | # | Title | Core Principle / Target | Status | Dossier |
 | :--- | :--- | :--- | :--- | :--- |
 | 15 | Toroidal Liquid-Bearing Surfaces | Recirculating trapped vortices cutting hydrodynamic skin-friction drag | Live | [15-toroidal-liquid-bearing-surfaces.md](./15-toroidal-liquid-bearing-surfaces.md) |
@@ -86,6 +86,7 @@ This directory contains all 97 first-principles discovery vectors across 93 doss
 | 93 | Kinetic-Desolvation-Gated Asymmetric Nanopore Ratchet | $28.4\ \mathrm{MHz}$ zero-DC pulse exploiting $800\times$ $\mathrm{Li}^+/\mathrm{Mg}^{2+}$ water-exchange gap ($1,174\times$ median selectivity); EXP-016 | Virtual-Validated (68%) | [93-kinetic-desolvation-nanopore-ratchet.md](./93-kinetic-desolvation-nanopore-ratchet.md) |
 | 97 | Steric-Excluded Current-Funneled Pinhole Self-Sealing | $1.34\ \mathrm{nm}$ bulky monomer electropolymerizes only inside $>1.34\ \mathrm{nm}$ pinholes ($15.5\times \to 680.4\times$ recovery); EXP-020 | Virtual-Validated (72%) | [97-steric-excluded-self-sealing-membrane.md](./97-steric-excluded-self-sealing-membrane.md) |
 | 94 | Minnaert-Resonant Cassie-Baxter Plastron Cavitation | $0.42\ \mathrm{MHz}$, $56\ \mathrm{kPa}$ resonant collapse of $8.5\ \mu\mathrm{m}$ air menisci cleaving adsorbed PFAS ($0.43\ \mathrm{kWh/m^3}$); EXP-017 | Wounded (58%) | [94-plastron-cavitation-pfas-cleavage.md](./94-plastron-cavitation-pfas-cleavage.md) |
+| 98 | Sub-Corona Dielectrophoretic Harp Fog & Mist Harvester | PTFE-jacketed vertical micro-wires ($E_{\text{surf}} = 1.56\ \mathrm{MV/m}$, zero $\mathrm{O_3}$) capturing $85.44\%$ of $8.9\ \mu\mathrm{m}$ fog ($8.08\times$ gain at $0.41\ \mathrm{Pa}$); EXP-021 | Virtual-Validated (74%) | [98-sub-corona-dielectrophoretic-harp-harvester.md](./98-sub-corona-dielectrophoretic-harp-harvester.md) |
 
 ### V. Ambient Energy, Electrochemistry & Planetary Carbon/Nitrogen/H2 (Vectors 01, 07, 13, 14, 17, 33, 34, 39, 54, 59, 61, 63, 65, 66, 92)
 | # | Title | Core Principle / Target | Status | Dossier |
