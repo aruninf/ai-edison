@@ -46,3 +46,6 @@ raw_measurements/
 .env
 .env.local
 config.local.json
+
+# Generated Hugging Face Dataset Export
+hf_dataset/
