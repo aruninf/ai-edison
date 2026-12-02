@@ -6,8 +6,8 @@
 * **Invention Domain:** Thermodynamics | Fluid Mechanics | Heat Transfer | Phase-Change
 * **Date Proposed:** 2026-11-25
 * **Status:** Virtual-Validated
-* **Primary Vector:** [77-thermo-acoustic-vapor-jet-chf-lattice.md](file:///Users/arunkumar/Downloads/inf-research/directions/77-thermo-acoustic-vapor-jet-chf-lattice.md)
-* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](file:///Users/arunkumar/Downloads/inf-research/directions/06-adversarial-physical-falsification.md)
+* **Primary Vector:** [77-thermo-acoustic-vapor-jet-chf-lattice.md](../directions/77-thermo-acoustic-vapor-jet-chf-lattice.md)
+* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](../directions/06-adversarial-physical-falsification.md)
 
 ---
 
@@ -22,7 +22,7 @@
 ## 3. High-Throughput In Silico Simulation Protocol
 * Coupled multi-physics solver combining Clausius-Clapeyron driving overpressure, self-consistent copper-385 substrate conduction drop, 3D internal microlayer evaporation resistance, shear-capped compressible nozzle discharge ($M_v \le 0.45$), and Poiseuille + inertial Tesla-diode liquid resupply.
 * Sweep across 10,000 parameter variations of base superheat $\Delta T_b$ ($5 - 45\ \mathrm{K}$), nozzle diameter $d_n$ ($40 - 160\ \mu\mathrm{m}$), pitch $p$ ($250 - 850\ \mu\mathrm{m}$), wall height $h_{\text{wall}}$ ($150 - 600\ \mu\mathrm{m}$), artery diameter $d_a$ ($30 - 110\ \mu\mathrm{m}$), and Tesla diodicity $\mathrm{Di}$ ($1.5 - 4.5$).
-* Simulation solver: [simulations/exp010_thermo_acoustic_chf_sweep.py](file:///Users/arunkumar/Downloads/inf-research/hypotheses/simulations/exp010_thermo_acoustic_chf_sweep.py)
+* Simulation solver: [simulations/exp010_thermo_acoustic_chf_sweep.py](simulations/exp010_thermo_acoustic_chf_sweep.py)
 
 ---
 

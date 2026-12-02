@@ -6,8 +6,8 @@
 * **Invention Domain:** Fluidics | Liquid Crystals | Structural Physics
 * **Date Proposed:** 2026-11-17
 * **Status:** Virtual-Validated
-* **Primary Vector:** [19-smectic-hydrostatic-decouplers.md](file:///Users/arunkumar/Downloads/inf-research/directions/19-smectic-hydrostatic-decouplers.md)
-* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](file:///Users/arunkumar/Downloads/inf-research/directions/06-adversarial-physical-falsification.md)
+* **Primary Vector:** [19-smectic-hydrostatic-decouplers.md](../directions/19-smectic-hydrostatic-decouplers.md)
+* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](../directions/06-adversarial-physical-falsification.md)
 
 ---
 
@@ -23,7 +23,7 @@
 ## 3. High-Throughput In Silico Simulation Protocol
 * Coupled solver modeling Janssen-de Gennes liquid crystal continuum elasticity, Frank splay/bend energy, and Navier-Stokes boundary slip.
 * Sweep across 10,000 parameter variations of column radius ($0.01 - 0.20\text{ m}$), layer modulus $B$ ($10^6 - 5 \times 10^7\text{ Pa}$), tilt angle $\psi$ ($15^\circ - 75^\circ$), and height $h$ ($5 - 100\text{ m}$).
-* Simulation solver: [simulations/exp008_hydrostatic_decoupler_sweep.py](file:///Users/arunkumar/Downloads/inf-research/hypotheses/simulations/exp008_hydrostatic_decoupler_sweep.py)
+* Simulation solver: [simulations/exp008_hydrostatic_decoupler_sweep.py](simulations/exp008_hydrostatic_decoupler_sweep.py)
 
 ---
 

@@ -72,7 +72,7 @@ Upon crossing the buckling threshold, stored elastic energy converts into dome k
    $$a_{\text{detach}}(d_p) = \frac{A_H}{4 \pi z_0^2 \rho_p d_p^2}$$
    Dimensional check: $[\mathrm{J}] / ([\mathrm{m^2}][\mathrm{kg/m^3}][\mathrm{m^2}]) = [\mathrm{kg\cdot m^2/s^2}] / [\mathrm{kg\cdot m}] = \mathrm{m/s^2}$. Valid.
 
-Evaluated across $10,000$ Monte Carlo trials in [exp012_thermal_snap_dust_ejection_sweep.py](file:///Users/arunkumar/Downloads/inf-research/hypotheses/simulations/exp012_thermal_snap_dust_ejection_sweep.py) (runtime $0.020\ \mathrm{s}$).
+Evaluated across $10,000$ Monte Carlo trials in [exp012_thermal_snap_dust_ejection_sweep.py](../hypotheses/simulations/exp012_thermal_snap_dust_ejection_sweep.py) (runtime $0.020\ \mathrm{s}$).
 
 ## 8. Physical constraints
 

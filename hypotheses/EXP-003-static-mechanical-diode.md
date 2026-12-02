@@ -6,8 +6,8 @@
 * **Invention Domain:** Materials | Mechanics | Structural Physics
 * **Date Proposed:** 2026-11-17
 * **Status:** Virtual-Validated
-* **Primary Vector:** [12-static-mechanical-diode.md](file:///Users/arunkumar/Downloads/inf-research/directions/12-static-mechanical-diode.md)
-* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](file:///Users/arunkumar/Downloads/inf-research/directions/06-adversarial-physical-falsification.md)
+* **Primary Vector:** [12-static-mechanical-diode.md](../directions/12-static-mechanical-diode.md)
+* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](../directions/06-adversarial-physical-falsification.md)
 
 ---
 
@@ -65,7 +65,7 @@
 ---
 
 ## 6. Simulation Code & Logs
-* Simulation sweep script: [simulations/exp003_mechanical_diode_sweep.py](file:///Users/arunkumar/Downloads/inf-research/hypotheses/simulations/exp003_mechanical_diode_sweep.py)
+* Simulation sweep script: [simulations/exp003_mechanical_diode_sweep.py](simulations/exp003_mechanical_diode_sweep.py)
 
 ---
 

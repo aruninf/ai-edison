@@ -6,8 +6,8 @@
 * **Invention Domain:** Materials | Physics | Thermodynamics | Thermal Storage
 * **Date Proposed:** 2026-11-17
 * **Status:** Virtual-Validated
-* **Primary Vector:** [20-dislocation-latent-heat-capacitors.md](file:///Users/arunkumar/Downloads/inf-research/directions/20-dislocation-latent-heat-capacitors.md)
-* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](file:///Users/arunkumar/Downloads/inf-research/directions/06-adversarial-physical-falsification.md)
+* **Primary Vector:** [20-dislocation-latent-heat-capacitors.md](../directions/20-dislocation-latent-heat-capacitors.md)
+* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](../directions/06-adversarial-physical-falsification.md)
 
 ---
 
@@ -29,7 +29,7 @@
 ## 3. High-Throughput In Silico Simulation Protocol
 * Coupled statistical-mechanics Slichter-Drickamer mean-field spin-crossover solver with elastic acoustic lattice phonon softening and hysteresis tracking.
 * Sweep across 10,000 parameter variations of transition temperature $T_c$ ($280 - 380\text{ K}$), molar mass ($40 - 90\text{ g/mol}$), phonon frequency softening ratio ($\omega_{LS}/\omega_{HS} \in [1.2, 2.2]$), and cooperative parameter $\Gamma$.
-* Simulation solver: [simulations/exp009_dislocation_heat_sweep.py](file:///Users/arunkumar/Downloads/inf-research/hypotheses/simulations/exp009_dislocation_heat_sweep.py)
+* Simulation solver: [simulations/exp009_dislocation_heat_sweep.py](simulations/exp009_dislocation_heat_sweep.py)
 
 ---
 

@@ -6,7 +6,7 @@ This dossier contains ready-to-deploy publication copy, academic preprint templa
 
 ## 1. Hacker News Submission (Show HN)
 
-* **Submission URL:** `https://github.com/aruninf/ai-edison`
+* **Submission URL:** `https://github.com/aruninf/first-principles-falsifier`
 * **Title:** Show HN: 20 uncatalogued physical mechanisms derived from first principles with in-silico sweeps
 * **Text / Comment:**
 
@@ -25,9 +25,9 @@ A few surviving mechanisms documented with full mathematics and reproduction scr
 * Static Mechanical Diode (EXP-003): Breaks the 150-year-old Maxwell-Betti reciprocity theorem in static mechanics. A monolithic chiral-Cosserat lattice provides 99.6% forward compressive force transmission, while backward force bifurcates into self-equilibrating toroidal hoop tension with 0.00% backward transmission (rectification ratio > 20,000 : 1).
 * Cooperative Spin-State Latent Heat Capacitor (EXP-009): All-solid, dry coordination crystals storing 351.6 kJ/kg latent heat (matching water-ice at 334 kJ/kg) isothermally via electronic spin crossover (S=0 to S=2) and acoustic bond softening with sub-0.5 K hysteresis and zero liquid phase.
 
-Repository: https://github.com/aruninf/ai-edison
-Compendium of all 20 mechanisms: https://github.com/aruninf/ai-edison/blob/main/DISCOVERY_COMPENDIUM.md
-Interactive Colab sweeps: https://colab.research.google.com/github/aruninf/ai-edison/blob/main/notebooks/run_all_sweeps.ipynb
+Repository: https://github.com/aruninf/first-principles-falsifier
+Compendium of all 20 mechanisms: https://github.com/aruninf/first-principles-falsifier/blob/main/DISCOVERY_COMPENDIUM.md
+Interactive Colab sweeps: https://colab.research.google.com/github/aruninf/first-principles-falsifier/blob/main/notebooks/run_all_sweeps.ipynb
 
 We welcome adversarial critique, boundary stress-testing, and experimental scrutiny on any derived equation or simulation model.
 ```
@@ -85,12 +85,12 @@ We welcome adversarial critique, boundary stress-testing, and experimental scrut
   Each script evaluates 10,000 multi-physics trials in under 0.05 seconds.
   
   Run them directly in your browser via Google Colab:
-  https://colab.research.google.com/github/aruninf/ai-edison/blob/main/notebooks/run_all_sweeps.ipynb (7/8)
+  https://colab.research.google.com/github/aruninf/first-principles-falsifier/blob/main/notebooks/run_all_sweeps.ipynb (7/8)
 
 * **Post 8 (Open Science Repository):**
   Full compendium of 20 uncatalogued mechanisms, governing equations, falsification statements, and simulation sweeps is completely open-source:
   
-  GitHub: https://github.com/aruninf/ai-edison
+  GitHub: https://github.com/aruninf/first-principles-falsifier
   
   If you work in experimental physics, metamaterials, or fluid dynamics, attack the derivations and help us test the physical boundary limits. (8/8)
 
@@ -128,8 +128,8 @@ Running 10,000 parameter variations across column radius R in [0.01, 0.05 m], la
 - Core liquid viscosity: eta ~ 0.048 Pa*s
 
 Full specification dossier and reproduction script (pure Python standard library):
-Dossier: https://github.com/aruninf/ai-edison/blob/main/hypotheses/EXP-008-smectic-hydrostatic-decoupler.md
-Solver: https://github.com/aruninf/ai-edison/blob/main/hypotheses/simulations/exp008_hydrostatic_decoupler_sweep.py
+Dossier: https://github.com/aruninf/first-principles-falsifier/blob/main/hypotheses/EXP-008-smectic-hydrostatic-decoupler.md
+Solver: https://github.com/aruninf/first-principles-falsifier/blob/main/hypotheses/simulations/exp008_hydrostatic_decoupler_sweep.py
 
 We are looking for feedback on boundary-layer dislocation creep: at what critical flow velocity would dynamic shear overcome the surface anchoring strength and restore classical hydrostatic scaling?
 ```

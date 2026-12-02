@@ -74,7 +74,7 @@ Kinetic energy of both pistons referred to $v_w$ gives $m_{\text{eff},w} = m_w +
    $$T(\omega) \to \frac{4 Z_w Z_a}{(Z_w + Z_a)^2} = 0.00112$$
    Recovers exact classical Fresnel acoustic transmission. Valid.
 
-Evaluated across $10,000$ Monte Carlo trials in [exp011_acoustic_impedance_transformer_sweep.py](file:///Users/arunkumar/Downloads/inf-research/hypotheses/simulations/exp011_acoustic_impedance_transformer_sweep.py) (runtime $0.081\ \mathrm{s}$).
+Evaluated across $10,000$ Monte Carlo trials in [exp011_acoustic_impedance_transformer_sweep.py](../hypotheses/simulations/exp011_acoustic_impedance_transformer_sweep.py) (runtime $0.081\ \mathrm{s}$).
 
 ## 8. Physical constraints
 

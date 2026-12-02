@@ -23,7 +23,7 @@ Across transport and reaction engineering, macroscopic bottlenecks typically liv
 * In CMOS transistors ($V_{dd} = 0.7\ \mathrm{V}$), switching energy $C V_{dd}^2$ is spent overpowering broadband $300\ \mathrm{K}$ thermal noise across the entire device rather than shaping the local phonon bath.
 
 ### 1.2 Protocol: Phase 0 and Phase 0.5
-To avoid incremental device variations, all candidates in this study were generated under the hardened discovery protocol in [RESEARCH_PROTOCOL.md](file:///Users/arunkumar/Downloads/inf-research/RESEARCH_PROTOCOL.md):
+To avoid incremental device variations, all candidates in this study were generated under the hardened discovery protocol in [RESEARCH_PROTOCOL.md](../RESEARCH_PROTOCOL.md):
 1. **Phase 0 (Unnoticed-Reality and Dropped-Term Audit):** Inspect standard continuum equations (Poiseuille, Hertz-Knudsen, Fourier, Duhamel-Neumann, Kramers) for dropped cross-terms such as strain gradients ($\nabla \boldsymbol{\varepsilon}$), surface-dipole alignment ($\boldsymbol{\mu}\cdot\mathbf{E}$), and spatial viscosity stratification ($\eta(y)$).
 2. **Phase 0.5 (Cross-Domain Synthesis):** Collide two unrelated physical domains so one domain supplies the missing constraint of the other (for example, pairing biological $2$ to $3\,k_B T$ stochastic switching with solid-state phononic bandgaps).
 3. **Adversarial Falsification and Carcass Retention:** State quantitative kill criteria before deriving hardware, check dimensional consistency and $k_B T$ / damping bounds, and publish killed hypotheses alongside surviving ones.
@@ -47,7 +47,7 @@ To avoid incremental device variations, all candidates in this study were genera
 
 ## 3. Primary Experimental Target: Wall-Localized Plug-Flow Inversion (Vector 90)
 
-Vector 90 ([90-wall-localized-plug-flow-inversion.md](file:///Users/arunkumar/Downloads/inf-research/directions/90-wall-localized-plug-flow-inversion.md)) is selected as the immediate experimental proof-of-concept because a transparent glass/ITO microchannel permits direct optical observation of the velocity profile $u(y)$ via micro-Particle Image Velocimetry ($\mu$-PIV).
+Vector 90 ([90-wall-localized-plug-flow-inversion.md](../directions/90-wall-localized-plug-flow-inversion.md)) is selected as the immediate experimental proof-of-concept because a transparent glass/ITO microchannel permits direct optical observation of the velocity profile $u(y)$ via micro-Particle Image Velocimetry ($\mu$-PIV).
 
 ### 3.1 Governing Equations
 Alternating $+V/-V$ interdigitated electrodes of spatial period $\Lambda = 40\ \mu\mathrm{m}$ on the channel walls produce an electric field decaying exponentially into the fluid:
@@ -66,7 +66,7 @@ For $\lambda = 0.051$ and $\beta = 4.0$, $Q_{\text{on}} / Q_{\text{off}} = 1.46$
 ## 4. In Silico Validation and Theoretical Extensions
 
 ### 4.1 Load-Bypassing Vacuum-Gap Thermal Firewall (Vector 83, `EXP-20261130-013`)
-To test spatial decoupling in thermal-mechanical systems, a 10,000-trial Monte Carlo sweep ([exp013_thermal_firewall_sweep.py](file:///Users/arunkumar/Downloads/inf-research/hypotheses/simulations/exp013_thermal_firewall_sweep.py)) evaluated a $0.80\ \mathrm{mm}$ evacuated stainless-steel foil ($P_{\text{vac}} \le 5.0\ \mathrm{Pa}$) separating $0.5\%$ to $2.0\%$ area-fraction $\mathrm{ZrO_2}$ load-bearing pillars from $15\%$ to $35\%$ area-fraction copper shunt blocks mounted on pre-buckled Invar-36/MnCuNi bimorph springs:
+To test spatial decoupling in thermal-mechanical systems, a 10,000-trial Monte Carlo sweep ([exp013_thermal_firewall_sweep.py](../hypotheses/simulations/exp013_thermal_firewall_sweep.py)) evaluated a $0.80\ \mathrm{mm}$ evacuated stainless-steel foil ($P_{\text{vac}} \le 5.0\ \mathrm{Pa}$) separating $0.5\%$ to $2.0\%$ area-fraction $\mathrm{ZrO_2}$ load-bearing pillars from $15\%$ to $35\%$ area-fraction copper shunt blocks mounted on pre-buckled Invar-36/MnCuNi bimorph springs:
 * **Viable Design Window:** `4,324 / 10,000` trials (`43.24%`) in `0.038 s`.
 * **Median Performance:** $U_{\text{on}} = 17,472.6\ \mathrm{W/(m^2\cdot K)}$, $U_{\text{off}} = 31.69\ \mathrm{W/(m^2\cdot K)}$ at $600\ ^\circ\mathrm{C}$, switching ratio **$572.8\times$**, snap stroke $179.8\ \mu\mathrm{m}$, diffusion response $0.44\ \mathrm{ms}$.
 * **Top Champion:** **$3,193.2\times$** switching ratio ($U_{\text{on}} = 46,626.8\ \mathrm{W/(m^2\cdot K)}$, $U_{\text{off}} = 14.60\ \mathrm{W/(m^2\cdot K)}$) under $199.6\ \mathrm{kPa}$ pack clamping.
@@ -83,7 +83,7 @@ To test spatial decoupling in thermal-mechanical systems, a 10,000-trial Monte C
 
 Per `RESEARCH_PROTOCOL.md` Phase 5, two mechanisms investigated during this cycle were killed by first-principles arithmetic and are preserved here:
 
-1. **Vector 84 (Dead): Kelvin-Meniscus Nanoporous Isotope Fractionator** ([84-kelvin-meniscus-isotope-fractionator-dead.md](file:///Users/arunkumar/Downloads/inf-research/directions/84-kelvin-meniscus-isotope-fractionator-dead.md))
+1. **Vector 84 (Dead): Kelvin-Meniscus Nanoporous Isotope Fractionator** ([84-kelvin-meniscus-isotope-fractionator-dead.md](../directions/84-kelvin-meniscus-isotope-fractionator-dead.md))
    * *Hypothesis:* Confining $\mathrm{H_2O}/\mathrm{D_2O}$ in $r = 1.5\ \mathrm{nm}$ pores amplifies surface-tension/molar-volume differences via the Kelvin equation to drive room-temperature heavy-water enrichment.
    * *Killing Blow:* At $298.15\ \mathrm{K}$, $\Delta(\gamma V_m) = +2.5 \times 10^{-9}\ \mathrm{J\cdot m/mol}$ yields $\alpha_{\text{Kelvin}} = \exp(0.00134) = 1.00134$ ($0.134\%$ shift), which is **$117\times$ weaker** than ordinary bulk $298\ \mathrm{K}$ evaporation ($\alpha_{\text{bulk}} = 1.157$, $15.7\%$).
 
@@ -106,11 +106,11 @@ Spatially selective material-state engineering provides a concrete, falsifiable 
 
 ## 7. Primary Artifacts
 
-* [83-snap-retracting-vacuum-thermal-firewall.md](file:///Users/arunkumar/Downloads/inf-research/directions/83-snap-retracting-vacuum-thermal-firewall.md) and [EXP-20261130-013](file:///Users/arunkumar/Downloads/inf-research/hypotheses/EXP-20261130-013-snap-retracting-thermal-firewall.md)
-* [84-kelvin-meniscus-isotope-fractionator-dead.md](file:///Users/arunkumar/Downloads/inf-research/directions/84-kelvin-meniscus-isotope-fractionator-dead.md)
-* [85-interfacial-dipole-evaporation-anomaly.md](file:///Users/arunkumar/Downloads/inf-research/directions/85-interfacial-dipole-evaporation-anomaly.md)
-* [86-strain-curvature-flexo-thermal-coupling.md](file:///Users/arunkumar/Downloads/inf-research/directions/86-strain-curvature-flexo-thermal-coupling.md)
-* [87-band-filtered-stochastic-resonance-logic.md](file:///Users/arunkumar/Downloads/inf-research/directions/87-band-filtered-stochastic-resonance-logic.md)
-* [88-non-thermal-cytoplasm-unjamming.md](file:///Users/arunkumar/Downloads/inf-research/directions/88-non-thermal-cytoplasm-unjamming.md)
-* [89-reversible-noise-assisted-ion-channel-computing.md](file:///Users/arunkumar/Downloads/inf-research/directions/89-reversible-noise-assisted-ion-channel-computing.md)
-* [90-wall-localized-plug-flow-inversion.md](file:///Users/arunkumar/Downloads/inf-research/directions/90-wall-localized-plug-flow-inversion.md)
+* [83-snap-retracting-vacuum-thermal-firewall.md](../directions/83-snap-retracting-vacuum-thermal-firewall.md) and [EXP-20261130-013](../hypotheses/EXP-20261130-013-snap-retracting-thermal-firewall.md)
+* [84-kelvin-meniscus-isotope-fractionator-dead.md](../directions/84-kelvin-meniscus-isotope-fractionator-dead.md)
+* [85-interfacial-dipole-evaporation-anomaly.md](../directions/85-interfacial-dipole-evaporation-anomaly.md)
+* [86-strain-curvature-flexo-thermal-coupling.md](../directions/86-strain-curvature-flexo-thermal-coupling.md)
+* [87-band-filtered-stochastic-resonance-logic.md](../directions/87-band-filtered-stochastic-resonance-logic.md)
+* [88-non-thermal-cytoplasm-unjamming.md](../directions/88-non-thermal-cytoplasm-unjamming.md)
+* [89-reversible-noise-assisted-ion-channel-computing.md](../directions/89-reversible-noise-assisted-ion-channel-computing.md)
+* [90-wall-localized-plug-flow-inversion.md](../directions/90-wall-localized-plug-flow-inversion.md)

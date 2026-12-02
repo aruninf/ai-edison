@@ -95,7 +95,7 @@ During the expansion pulse, vapor overpressure attempts to push liquid backward 
 
 5. **Sustained Heat Flux:**
    $$q'' = \min\left(q''_{\text{vapor}},\ q''_{\text{liq,limit}},\ \frac{\Delta T_{\text{int}}}{R_{\text{evap}}}\right)$$
-   Evaluated across $10,000$ Monte Carlo parameter trials in [exp010_thermo_acoustic_chf_sweep.py](file:///Users/arunkumar/Downloads/inf-research/hypotheses/simulations/exp010_thermo_acoustic_chf_sweep.py) (runtime $0.158\ \mathrm{s}$).
+   Evaluated across $10,000$ Monte Carlo parameter trials in [exp010_thermo_acoustic_chf_sweep.py](../hypotheses/simulations/exp010_thermo_acoustic_chf_sweep.py) (runtime $0.158\ \mathrm{s}$).
 
 ## 8. Physical constraints
 

@@ -25,7 +25,7 @@ This repository therefore separates **phenomenon discovery** from **device engin
 
 ## 2. Hypothesis Formulation Standard
 
-Every proposed invention must be formalized using the template in [experiment-template.md](file:///Users/arunkumar/Downloads/inf-research/frameworks/experiment-template.md) before executing virtual sweeps.
+Every proposed invention must be formalized using the template in [experiment-template.md](frameworks/experiment-template.md) before executing virtual sweeps.
 
 A valid hypothesis must define:
 * **Mechanism:** What specific physical, chemical, or informational principle produces the effect?
@@ -48,7 +48,7 @@ Never evaluate an invention in isolation. Every measurement must compare directl
 
 ## 5. Uncensored Discovery Protocol
 
-All new hypothesis generation and first-principles reasoning must strictly follow the hardened rules defined in [RESEARCH_PROTOCOL.md](file:///Users/arunkumar/Downloads/inf-research/RESEARCH_PROTOCOL.md). 
+All new hypothesis generation and first-principles reasoning must strictly follow the hardened rules defined in [RESEARCH_PROTOCOL.md](RESEARCH_PROTOCOL.md). 
 
 Key mandatory directives:
 * **Anti-Hedge Protocol:** Zero banned phrases (*promising, cutting-edge, revolutionary, robust, etc.*), mandatory magnitude obligations, and numeric confidence ratings.

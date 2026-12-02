@@ -1,6 +1,6 @@
 # Master Discovery Compendium: Uncatalogued Physical Inventions
 
-A structured first-principles register of 20 uncatalogued physical mechanisms, formulated and stress-tested according to the mandatory standards in [RESEARCH_PROTOCOL.md](file:///Users/arunkumar/Downloads/inf-research/RESEARCH_PROTOCOL.md).
+A structured first-principles register of 20 uncatalogued physical mechanisms, formulated and stress-tested according to the mandatory standards in [RESEARCH_PROTOCOL.md](RESEARCH_PROTOCOL.md).
 
 Every entry follows the 16-point output template: stripped requirements, explicit falsification statements, derived governing mathematics, contradiction ledgers, and quantified failure thresholds.
 

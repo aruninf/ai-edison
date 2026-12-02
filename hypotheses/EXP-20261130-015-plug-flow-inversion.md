@@ -6,8 +6,8 @@
 * **Invention Domain:** Fluidics | Rheology | Heat Transfer | Spatially Selective Material-State Engineering
 * **Date Proposed:** 2026-11-30
 * **Status:** Virtual-Validated
-* **Primary Vector:** [90-wall-localized-plug-flow-inversion.md](file:///Users/arunkumar/Downloads/inf-research/directions/90-wall-localized-plug-flow-inversion.md)
-* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](file:///Users/arunkumar/Downloads/inf-research/directions/06-adversarial-physical-falsification.md)
+* **Primary Vector:** [90-wall-localized-plug-flow-inversion.md](../directions/90-wall-localized-plug-flow-inversion.md)
+* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](../directions/06-adversarial-physical-falsification.md)
 
 ---
 
@@ -21,7 +21,7 @@
 
 ## 3. High-Throughput In Silico Simulation Protocol
 * Coupled electro-rheological-Poiseuille solver evaluating DEP alignment ratio ($U_{\text{DEP}} / k_B T$), pearl-chaining threshold, two-zone viscosity contrast $\beta$, volumetric flow gain, pressure drop reduction, and Joule heating across 10,000 parameter trials.
-* Simulation solver: [simulations/exp015_plug_flow_inversion_sweep.py](file:///Users/arunkumar/Downloads/inf-research/hypotheses/simulations/exp015_plug_flow_inversion_sweep.py)
+* Simulation solver: [simulations/exp015_plug_flow_inversion_sweep.py](simulations/exp015_plug_flow_inversion_sweep.py)
 
 ---
 

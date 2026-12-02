@@ -6,8 +6,8 @@
 * **Invention Domain:** Materials | Physics | Mechanics | Energy Storage
 * **Date Proposed:** 2026-11-17
 * **Status:** Proposed
-* **Primary Vector:** [18-topological-acoustic-soliton-flywheels.md](file:///Users/arunkumar/Downloads/inf-research/directions/18-topological-acoustic-soliton-flywheels.md)
-* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](file:///Users/arunkumar/Downloads/inf-research/directions/06-adversarial-physical-falsification.md)
+* **Primary Vector:** [18-topological-acoustic-soliton-flywheels.md](../directions/18-topological-acoustic-soliton-flywheels.md)
+* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](../directions/06-adversarial-physical-falsification.md)
 
 ---
 

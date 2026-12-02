@@ -6,8 +6,8 @@
 * **Invention Domain:** Acoustics | Metamaterials | Mechanics | Cross-Domain Sensing
 * **Date Proposed:** 2026-11-25
 * **Status:** Virtual-Validated
-* **Primary Vector:** [78-acoustic-mechanical-impedance-transformer.md](file:///Users/arunkumar/Downloads/inf-research/directions/78-acoustic-mechanical-impedance-transformer.md)
-* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](file:///Users/arunkumar/Downloads/inf-research/directions/06-adversarial-physical-falsification.md)
+* **Primary Vector:** [78-acoustic-mechanical-impedance-transformer.md](../directions/78-acoustic-mechanical-impedance-transformer.md)
+* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](../directions/06-adversarial-physical-falsification.md)
 
 ---
 
@@ -22,7 +22,7 @@
 ## 3. High-Throughput In Silico Simulation Protocol
 * Coupled electro-mechano-acoustic circuit solver evaluating complex input impedance $Z_{\text{ac},w}(\omega)$ and power transmission $T(\omega)$ across 15 log-spaced frequencies ($2.0$ to $30.0\ \mathrm{kHz}$).
 * Sweep across 10,000 parameter variations of $r_w$ ($40 - 160\ \mu\mathrm{m}$), $p$ ($0.8 - 2.5\ \mathrm{mm}$), $\Gamma$ ($3.0 - 14.0$), $t_a$ ($1.0 - 8.0\ \mu\mathrm{m}$), $f_{\text{res}}$ ($4 - 20\ \mathrm{kHz}$), and $\eta_{\text{loss}}$ ($0.02 - 0.12$).
-* Simulation solver: [simulations/exp011_acoustic_impedance_transformer_sweep.py](file:///Users/arunkumar/Downloads/inf-research/hypotheses/simulations/exp011_acoustic_impedance_transformer_sweep.py)
+* Simulation solver: [simulations/exp011_acoustic_impedance_transformer_sweep.py](simulations/exp011_acoustic_impedance_transformer_sweep.py)
 
 ---
 

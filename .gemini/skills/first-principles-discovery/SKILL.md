@@ -1,6 +1,6 @@
 ---
 name: first-principles-discovery
-description: Autonomous first-principles physical discovery engine. Formulates uncatalogued physical mechanisms, mathematical models, falsification criteria, and in silico simulation sweeps outside established textbooks and commercial engineering limits.
+description: Autonomous first-principles physical discovery and falsification engine (first-principles-falsifier). Formulates uncatalogued physical mechanisms, mathematical models, falsification criteria, and in silico simulation sweeps outside established textbooks and commercial engineering limits.
 ---
 
 # First-Principles Discovery Skill

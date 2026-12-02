@@ -1,6 +1,6 @@
 # AI-Edison Voice Copilot
 
-Voice-Driven First-Principles R&D & Falsification Copilot built on the `aruninf/ai-edison` repository for the **"Build with Google Gemini: Shape What's Next"** hackathon (Open Innovation track).
+Voice-Driven First-Principles R&D & Falsification Copilot built on the `aruninf/first-principles-falsifier` repository for the **"Build with Google Gemini: Shape What's Next"** hackathon (Open Innovation track).
 
 ## Architecture
 

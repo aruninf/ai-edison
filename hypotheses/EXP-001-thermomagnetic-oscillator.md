@@ -6,8 +6,8 @@
 * **Invention Domain:** Energy | Mechanics | Materials
 * **Date Proposed:** 2026-11-17
 * **Status:** In-Simulation
-* **Primary Vector:** [01-environmental-gradient-machines.md](file:///Users/arunkumar/Downloads/inf-research/directions/01-environmental-gradient-machines.md)
-* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](file:///Users/arunkumar/Downloads/inf-research/directions/06-adversarial-physical-falsification.md)
+* **Primary Vector:** [01-environmental-gradient-machines.md](../directions/01-environmental-gradient-machines.md)
+* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](../directions/06-adversarial-physical-falsification.md)
 
 ---
 
@@ -61,4 +61,4 @@
 ---
 
 ## 6. Simulation Code & Logs
-* Simulation sweep script: [simulations/exp001_thermomagnetic_sweep.py](file:///Users/arunkumar/Downloads/inf-research/hypotheses/simulations/exp001_thermomagnetic_sweep.py)
+* Simulation sweep script: [simulations/exp001_thermomagnetic_sweep.py](simulations/exp001_thermomagnetic_sweep.py)

@@ -6,8 +6,8 @@
 * **Invention Domain:** Thermal Physics | Energy Storage | Mechanics | Materials
 * **Date Proposed:** 2026-11-30
 * **Status:** Virtual-Validated
-* **Primary Vector:** [83-snap-retracting-vacuum-thermal-firewall.md](file:///Users/arunkumar/Downloads/inf-research/directions/83-snap-retracting-vacuum-thermal-firewall.md)
-* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](file:///Users/arunkumar/Downloads/inf-research/directions/06-adversarial-physical-falsification.md)
+* **Primary Vector:** [83-snap-retracting-vacuum-thermal-firewall.md](../directions/83-snap-retracting-vacuum-thermal-firewall.md)
+* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](../directions/06-adversarial-physical-falsification.md)
 
 ---
 
@@ -22,7 +22,7 @@
 ## 3. High-Throughput In Silico Simulation Protocol
 * Coupled thermo-elastic-radiative-kinetic solver evaluating $\mathrm{ZrO_2}$ pillar compressive stress, bimorph saddle-node snap stroke, thermal diffusion response time, ON-state Cu shunt conductance, and $600\ ^\circ\mathrm{C}$ OFF-state conduction + radiation + free-molecular gas conductance.
 * Sweep across 10,000 parameter variations of pitch $p$ ($3.0$ to $5.0\ \mathrm{mm}$), cavity height $h_{\text{cav}}$ ($0.50$ to $0.90\ \mathrm{mm}$), pillar area fraction $f_p$ ($0.5\%$ to $2.0\%$), clamping pressure $P_{\text{pack}}$ ($50$ to $250\ \mathrm{kPa}$), bimorph thickness $t_b$ ($35$ to $65\ \mu\mathrm{m}$), shunt area fraction $f_{\text{shunt}}$ ($15\%$ to $35\%$), contact resistance $R_c$ ($0.05$ to $0.25\ \mathrm{K\cdot cm^2/W}$), and vacuum pressure $P_{\text{vac}}$ ($0.1$ to $5.0\ \mathrm{Pa}$).
-* Simulation solver: [simulations/exp013_thermal_firewall_sweep.py](file:///Users/arunkumar/Downloads/inf-research/hypotheses/simulations/exp013_thermal_firewall_sweep.py)
+* Simulation solver: [simulations/exp013_thermal_firewall_sweep.py](simulations/exp013_thermal_firewall_sweep.py)
 
 ---
 

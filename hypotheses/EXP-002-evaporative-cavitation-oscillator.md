@@ -6,8 +6,8 @@
 * **Invention Domain:** Materials | Physics | Fluidics | Multi-Domain Transduction
 * **Date Proposed:** 2026-11-17
 * **Status:** Virtual-Validated
-* **Primary Vector:** [07-transpiration-cavitation-metamaterials.md](file:///Users/arunkumar/Downloads/inf-research/directions/07-transpiration-cavitation-metamaterials.md)
-* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](file:///Users/arunkumar/Downloads/inf-research/directions/06-adversarial-physical-falsification.md)
+* **Primary Vector:** [07-transpiration-cavitation-metamaterials.md](../directions/07-transpiration-cavitation-metamaterials.md)
+* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](../directions/06-adversarial-physical-falsification.md)
 
 ---
 
@@ -79,7 +79,7 @@
 ---
 
 ## 6. Simulation Code & Logs
-* Simulation sweep script: [simulations/exp002_cavitation_sweep.py](file:///Users/arunkumar/Downloads/inf-research/hypotheses/simulations/exp002_cavitation_sweep.py)
+* Simulation sweep script: [simulations/exp002_cavitation_sweep.py](simulations/exp002_cavitation_sweep.py)
 
 ---
 

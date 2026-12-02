@@ -6,8 +6,8 @@
 * **Invention Domain:** Materials | Physics | Chemistry | Environmental Engineering
 * **Date Proposed:** 2026-11-17
 * **Status:** Virtual-Validated
-* **Primary Vector:** [13-mechanochemical-vapor-engines.md](file:///Users/arunkumar/Downloads/inf-research/directions/13-mechanochemical-vapor-engines.md)
-* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](file:///Users/arunkumar/Downloads/inf-research/directions/06-adversarial-physical-falsification.md)
+* **Primary Vector:** [13-mechanochemical-vapor-engines.md](../directions/13-mechanochemical-vapor-engines.md)
+* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](../directions/06-adversarial-physical-falsification.md)
 
 ---
 
@@ -29,7 +29,7 @@
 * **Simulation Engine & Methodology:**
   * Coupled solver modeling Flory-Huggins adsorption swelling, non-linear post-buckling mechanics, dynamic contact-angle switching kinetics, and Hagen-Poiseuille micro-drain fluid discharge.
   * Sweep across 10,000 randomized configurations of pore radius, rib aspect ratio, ambient RH, and ligand switching efficiency.
-* **Simulation Script:** [simulations/exp004_water_generator_sweep.py](file:///Users/arunkumar/Downloads/inf-research/hypotheses/simulations/exp004_water_generator_sweep.py)
+* **Simulation Script:** [simulations/exp004_water_generator_sweep.py](simulations/exp004_water_generator_sweep.py)
 
 ---
 

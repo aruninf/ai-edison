@@ -6,8 +6,8 @@
 * **Invention Domain:** Materials | Physics | Chemistry | Energy
 * **Date Proposed:** 2026-11-17
 * **Status:** Proposed
-* **Primary Vector:** [17-flexogalvanic-redox-engines.md](file:///Users/arunkumar/Downloads/inf-research/directions/17-flexogalvanic-redox-engines.md)
-* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](file:///Users/arunkumar/Downloads/inf-research/directions/06-adversarial-physical-falsification.md)
+* **Primary Vector:** [17-flexogalvanic-redox-engines.md](../directions/17-flexogalvanic-redox-engines.md)
+* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](../directions/06-adversarial-physical-falsification.md)
 
 ---
 

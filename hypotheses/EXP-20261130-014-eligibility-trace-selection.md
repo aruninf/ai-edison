@@ -6,8 +6,8 @@
 * **Invention Domain:** Soft Matter | Polymer Physics | Kinetics | Spatially Selective Material-State Engineering
 * **Date Proposed:** 2026-11-30
 * **Status:** Virtual-Validated (Narrow Window: 2.80% viable; requires low barrier disorder)
-* **Primary Vector:** [91-abiotic-eligibility-trace-selection.md](file:///Users/arunkumar/Downloads/inf-research/directions/91-abiotic-eligibility-trace-selection.md)
-* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](file:///Users/arunkumar/Downloads/inf-research/directions/06-adversarial-physical-falsification.md)
+* **Primary Vector:** [91-abiotic-eligibility-trace-selection.md](../directions/91-abiotic-eligibility-trace-selection.md)
+* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](../directions/06-adversarial-physical-falsification.md)
 
 ---
 
@@ -21,7 +21,7 @@
 
 ## 3. High-Throughput In Silico Simulation Protocol
 * 3-state Kramers rate integration across 20 disordered local sites per trial, sweeping $\Delta E_{A\to B}$ ($38$ to $44\,k_B T$), $\Delta E_{A^*\to A}$ ($23$ to $26.5\,k_B T$), $\Delta E_{A^*\to B}$ ($28.5$ to $33\,k_B T$), $\delta E_{\text{global}}$ ($6$ to $10.5\,k_B T$), delay $\Delta t_{\text{short}}$ ($1$ to $3\ \mathrm{s}$) vs. $30\ \mathrm{s}$ control, and Gaussian barrier disorder $\sigma_E$ ($0$ to $3.0\,k_B T$).
-* Simulation solver: [simulations/exp014_eligibility_trace_sweep.py](file:///Users/arunkumar/Downloads/inf-research/hypotheses/simulations/exp014_eligibility_trace_sweep.py)
+* Simulation solver: [simulations/exp014_eligibility_trace_sweep.py](simulations/exp014_eligibility_trace_sweep.py)
 
 ---
 

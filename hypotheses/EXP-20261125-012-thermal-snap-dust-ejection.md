@@ -6,8 +6,8 @@
 * **Invention Domain:** Mechanics | Optics | Space Systems | Materials
 * **Date Proposed:** 2026-11-25
 * **Status:** Virtual-Validated
-* **Primary Vector:** [79-diurnal-thermal-snap-anvil-dust-ejection.md](file:///Users/arunkumar/Downloads/inf-research/directions/79-diurnal-thermal-snap-anvil-dust-ejection.md)
-* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](file:///Users/arunkumar/Downloads/inf-research/directions/06-adversarial-physical-falsification.md)
+* **Primary Vector:** [79-diurnal-thermal-snap-anvil-dust-ejection.md](../directions/79-diurnal-thermal-snap-anvil-dust-ejection.md)
+* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](../directions/06-adversarial-physical-falsification.md)
 
 ---
 
@@ -22,7 +22,7 @@
 ## 3. High-Throughput In Silico Simulation Protocol
 * Coupled thermo-elastic-impact solver evaluating thermal mismatch strain, bending stress, snap kinetic velocity, anvil deceleration, and van der Waals particle detachment diameter.
 * Sweep across 10,000 parameter variations of $\Delta T$ ($15 - 100\ \mathrm{K}$), $\Delta \alpha$ ($10 - 24\ \mathrm{ppm/K}$), $t_d$ ($15 - 80\ \mu\mathrm{m}$), $r_d$ ($0.5 - 3.0\ \mathrm{mm}$), $\eta_{\text{snap}}$ ($0.15 - 0.45$), and $\Delta x_{\text{stop}}$ ($0.25 - 1.50\ \mu\mathrm{m}$).
-* Simulation solver: [simulations/exp012_thermal_snap_dust_ejection_sweep.py](file:///Users/arunkumar/Downloads/inf-research/hypotheses/simulations/exp012_thermal_snap_dust_ejection_sweep.py)
+* Simulation solver: [simulations/exp012_thermal_snap_dust_ejection_sweep.py](simulations/exp012_thermal_snap_dust_ejection_sweep.py)
 
 ---
 

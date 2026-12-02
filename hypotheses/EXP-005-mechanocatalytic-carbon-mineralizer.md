@@ -6,8 +6,8 @@
 * **Invention Domain:** Materials | Chemistry | Environmental Engineering | Civil Infrastructure
 * **Date Proposed:** 2026-11-17
 * **Status:** Virtual-Validated
-* **Primary Vector:** [14-abiotic-mechanocatalytic-mineralization.md](file:///Users/arunkumar/Downloads/inf-research/directions/14-abiotic-mechanocatalytic-mineralization.md)
-* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](file:///Users/arunkumar/Downloads/inf-research/directions/06-adversarial-physical-falsification.md)
+* **Primary Vector:** [14-abiotic-mechanocatalytic-mineralization.md](../directions/14-abiotic-mechanocatalytic-mineralization.md)
+* **Adversarial Audit Vector:** [06-adversarial-physical-falsification.md](../directions/06-adversarial-physical-falsification.md)
 
 ---
 
@@ -29,7 +29,7 @@
 * **Simulation Engine & Methodology:**
   * Coupled solver modeling piezoelectric electro-mechanics, Nernst-Planck ionic diffusion in pore solution, Butler-Volmer piezocatalytic reaction kinetics, and precipitation crack closure.
   * Sweep across 10,000 randomized configurations of piezoelectric coefficient, traffic stress amplitude, ambient $\text{CO}_2$ concentration, matrix porosity, and calcium ion concentration.
-* **Simulation Script:** [simulations/exp005_mineralization_sweep.py](file:///Users/arunkumar/Downloads/inf-research/hypotheses/simulations/exp005_mineralization_sweep.py)
+* **Simulation Script:** [simulations/exp005_mineralization_sweep.py](simulations/exp005_mineralization_sweep.py)
 
 ---
 

@@ -12,13 +12,13 @@ To install globally for all Antigravity sessions:
 
 ```bash
 mkdir -p ~/.gemini/skills/first-principles-discovery
-curl -sSL https://raw.githubusercontent.com/aruninf/ai-edison/main/SKILL.md -o ~/.gemini/skills/first-principles-discovery/SKILL.md
+curl -sSL https://raw.githubusercontent.com/aruninf/first-principles-falsifier/main/SKILL.md -o ~/.gemini/skills/first-principles-discovery/SKILL.md
 ```
 
 Or clone the entire repository directly into your local agent skills folder:
 
 ```bash
-git clone https://github.com/aruninf/ai-edison.git ~/.gemini/skills/first-principles-discovery
+git clone https://github.com/aruninf/first-principles-falsifier.git ~/.gemini/skills/first-principles-discovery
 ```
 
 Once installed, Antigravity automatically detects `first-principles-discovery` upon startup.
@@ -32,11 +32,11 @@ Install the skill into your user-level or project-level Claude configuration:
 ```bash
 # Project-level installation
 mkdir -p .claude/skills/first-principles-discovery
-curl -sSL https://raw.githubusercontent.com/aruninf/ai-edison/main/SKILL.md -o .claude/skills/first-principles-discovery/SKILL.md
+curl -sSL https://raw.githubusercontent.com/aruninf/first-principles-falsifier/main/SKILL.md -o .claude/skills/first-principles-discovery/SKILL.md
 
 # Global user-level installation
 mkdir -p ~/.claude/skills/first-principles-discovery
-curl -sSL https://raw.githubusercontent.com/aruninf/ai-edison/main/SKILL.md -o ~/.claude/skills/first-principles-discovery/SKILL.md
+curl -sSL https://raw.githubusercontent.com/aruninf/first-principles-falsifier/main/SKILL.md -o ~/.claude/skills/first-principles-discovery/SKILL.md
 ```
 
 ---
@@ -46,7 +46,7 @@ curl -sSL https://raw.githubusercontent.com/aruninf/ai-edison/main/SKILL.md -o ~
 Clone the repository into your project workspace:
 
 ```bash
-git clone https://github.com/aruninf/ai-edison.git
+git clone https://github.com/aruninf/first-principles-falsifier.git
 ```
 
 The repository includes pre-configured skill paths:
@@ -99,8 +99,8 @@ The skill comes with high-throughput multi-physics simulation solvers built pure
 
 ```bash
 # Clone the repository
-git clone https://github.com/aruninf/ai-edison.git
-cd ai-edison
+git clone https://github.com/aruninf/first-principles-falsifier.git
+cd first-principles-falsifier
 
 # Run a 10,000-trial Monte Carlo sweep for the Static Mechanical Diode
 python3 hypotheses/simulations/exp003_mechanical_diode_sweep.py 10000
