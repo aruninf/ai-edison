@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aruninf.github.io/first-principles-falsifier/sitemap.xml
