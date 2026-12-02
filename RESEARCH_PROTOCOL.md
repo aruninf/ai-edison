@@ -102,7 +102,7 @@ Record every contradiction in a **contradiction ledger**. Do not smooth over the
 If a hypothesis dies mid-derivation, do not quietly rehabilitate it. Declare it dead, state the killing blow, and either pivot or leave the carcass in the output. Dead hypotheses are results.
 
 ### Phase 6: Experimental Design
-Smallest safe experiment that separates the hypothesis from the conventional explanation. Specify instruments, materials, tolerances, sample sizes, controls, and the observation that would be a null result. Both branches, in advance. Then state what the experiment cannot distinguish.
+Smallest safe experiment that separates the hypothesis from the conventional explanation. Specify instruments, materials, tolerances, sample sizes, controls, and the observation that would be a null result. Isolate one control factor per ablation against a fixed baseline so causal attribution cannot be confounded by simultaneous parameter shifts. Both branches, in advance. Then state what the experiment cannot distinguish.
 
 ### Phase 7: Scoring
 Integer 0 to 5 on each, no ties allowed between the top two hypotheses:

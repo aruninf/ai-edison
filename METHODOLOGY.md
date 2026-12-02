@@ -56,3 +56,12 @@ Key mandatory directives:
 * **10-Axis Diversity Matrix:** Explorations must differ on at least 4 of 10 fundamental physical axes.
 * **Explicit Contradiction Ledger:** All contradictions, edge-case failures, and unresolved limitations must be logged and published.
 * **Dead-Hypothesis Carcass Retention:** Falsified ideas remain in the record as negative discoveries.
+
+## 6. Related Work & Automated Falsification Context
+
+Our Popperian falsification-first design aligns with recent work on AI-Generated Science (AIGS), notably Liu et al. (2024), *"AIGS: Generating Science from AI-Powered Automated Falsification"* ([arXiv:2411.11910](https://arxiv.org/abs/2411.11910), [Baby-AIGS](https://github.com/AgentForceTeamOfficial/Baby-AIGS)). Key methodological lessons incorporated from that line of work:
+
+* **Single-Factor Ablation Discipline:** In Baby-AIGS, human evaluation found that automated falsification scored 1.80/2.00 on identifying important factors but only 1.00/2.00 on ablation consistency and 0.95/2.00 on conclusion correctness when multiple variables shifted at once. Phase 6 experiments and simulation sweeps in this repository therefore isolate one control variable per ablation against a fixed baseline.
+* **Diversity-Driven Multi-Sampling:** Selecting candidate mechanisms with minimal textual/structural overlap against prior turns prevents mode collapse during Phase 2 divergence.
+* **Executable Verification Scaffolds:** Just as Baby-AIGS pairs a constrained Domain-Specific Language (DSL) with an execution agent to achieve near-100% run reliability, this repository enforces standalone pure-Python Monte Carlo sweeps (`hypotheses/simulations/exp*.py`) with zero external dependencies.
+* **Scope Distinction:** Whereas Baby-AIGS targets empirical machine-learning benchmarks (data engineering, instruction alignment, language modeling), First-Principles Falsifier applies Popperian falsification to zero-retrieval physics, dimensional consistency, conservation laws, and thermodynamic bounds.
