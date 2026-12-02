@@ -1,4 +1,4 @@
-# Autonomous Discovery Intelligence: Discover What Does Not Yet Exist
+# First-Principles Falsifier: An AI-Assisted Scientific Discovery Framework
 
 [![In Silico Sweeps](https://github.com/aruninf/ai-edison/actions/workflows/verify_sweeps.yml/badge.svg)](https://github.com/aruninf/ai-edison/actions/workflows/verify_sweeps.yml)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aruninf/ai-edison/blob/main/notebooks/run_all_sweeps.ipynb)
