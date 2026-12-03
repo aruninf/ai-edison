@@ -69,15 +69,18 @@ Dimensions: $[m_{\text{osc}} B / I] = (\text{A}\cdot\text{m}^2)(\text{kg}\cdot\t
 2. How does 3D Radon reconstruction handle tag motion between the $X$, $Y$, and $Z$ gradient projections?
 
 ## 15. Validator Verdicts & Score Card
+- **Prior-Art Audit (`INVENTION_VALIDATOR.md` Section 6):**
+  - **US 11,774,300 (2023):** Discloses magnetic resonant markers whose restoring field and resonance frequency vary in a magnetic gradient, including multi-directional gradients for 3D position and orientation estimation.
+  - **2026 arXiv (*Gradient-Field Frequency Encoding for 1D Localization of Magneto-Mechanical Resonators*):** Experimentally validates gradient-field frequency encoding of magneto-mechanical resonators for 1D localization.
 - **Validator Status (`INVENTION_VALIDATOR.md`):**
-  - Physical validity: `Plausible but unverified`
+  - Physical validity: `Supported`
   - Mathematical validity: `Verified`
-  - Simulation validity: `Partially reproduced` (uses 1-mode ringdown envelope; full 3D PEEC + Langevin pending)
+  - Simulation validity: `Partially reproduced`
   - Experimental validation: `Not tested`
-  - Prior-art status: `No close reference found in searched sources`
-  - Novelty status: `Potentially distinctive feature`
-  - **Overall:** `POTENTIALLY NOVEL - NEEDS EVIDENCE`
-- **Score card:** Originality `5/5`, Math `5/5`, Plausibility `4/5`, Testability `5/5`, Impact `5/5`, Cost `3/5` (Total `27/30`, Confidence `74%` based on verified 20-tag resolution and 500-trial sweep; unverified pivot $Q$ and steel shimming).
+  - Prior-art status: `Close prior art found`
+  - Novelty status: `Appears already known`
+  - **Overall:** `REJECTED` (novelty disproved by US 11,774,300 and 2026 gradient-encoding paper)
+- **Score card:** Originality `1/5`, Math `5/5`, Plausibility `4/5`, Testability `5/5`, Impact `4/5`, Cost `3/5` (Total `22/30`, Confidence `90%` that the core gradient-frequency encoding mechanism works physically, and `0%` novelty over cited prior art).
 
 ## 16. Status
-`live` (`POTENTIALLY NOVEL - NEEDS EVIDENCE`)
+`dead` (Killed by `INVENTION_VALIDATOR.md` Section 6 Prior-Art Audit: US 11,774,300 and 2026 arXiv paper already disclose and experimentally validate gradient-field frequency encoding of magneto-mechanical resonators.)
