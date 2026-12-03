@@ -76,4 +76,4 @@ Dimensions: $[P_{\text{th}}] = (\text{V}^2)/(\Omega) = \text{W}$.
 - **Confidence:** `78%` (Tap-optimized Q_L, -64.6 dBm threshold, and 1,000-trial Friis link budget are verified; discrete varactor parasitic loading requires benchtop VNA test.)
 
 ## 16. Status
-`live`
+`dead` (Killed by Phase 4.6 Triviality/Novelty check: varactor-coupled RF subharmonic $2f_0 \to f_0$ parametric dividers exist in RF engineering literature.)
