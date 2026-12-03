@@ -65,3 +65,11 @@ Our Popperian falsification-first design aligns with recent work on AI-Generated
 * **Diversity-Driven Multi-Sampling:** Selecting candidate mechanisms with minimal textual/structural overlap against prior turns prevents mode collapse during Phase 2 divergence.
 * **Executable Verification Scaffolds:** Just as Baby-AIGS pairs a constrained Domain-Specific Language (DSL) with an execution agent to achieve near-100% run reliability, this repository enforces standalone pure-Python Monte Carlo sweeps (`hypotheses/simulations/exp*.py`) with zero external dependencies.
 * **Scope Distinction:** Whereas Baby-AIGS targets empirical machine-learning benchmarks (data engineering, instruction alignment, language modeling), First-Principles Falsifier applies Popperian falsification to zero-retrieval physics, dimensional consistency, conservation laws, and thermodynamic bounds.
+
+## 7. Mandatory Invention Validation Gate
+
+Before any discovery dossier can be marked `live` or promoted for physical prototyping, it must pass the full review protocol in [INVENTION_VALIDATOR.md](INVENTION_VALIDATOR.md):
+* **8-Label Evidence Discipline:** Every critical claim and magnitude must carry one of `[ESTABLISHED]`, `[MEASURED]`, `[SIMULATED]`, `[CALCULATED]`, `[ASSUMED]`, `[HYPOTHESIS]`, `[UNKNOWN]`, or `[CONTRADICTED]`. Never promote an assumption or simulation to experimental fact.
+* **Assumption & Code Audit:** Extract all assumptions into an Assumption Audit Table, inspect and execute the actual simulation code (checking two-way paths, finite-geometry boundaries, transmitter leakage, receiver noise floors, stochastic Langevin thermal noise, $P_d$, and $P_{\text{fa}}$), and assign a code-audit verdict (`CODE CONSISTENT`, `PARTIALLY CONSISTENT`, or `NOT CONSISTENT`).
+* **Prior-Art & Novelty Gate:** Run the single-sentence novelty test and prior-art table; reject parameter/packaging/application tweaks or known circuit topologies under Phase 4.6 / Phase 5.
+* **Separate Verdict Table:** Report independent verdicts across all 7 areas (Physical, Mathematical, Simulation, Experimental, Prior-Art, Novelty, Practical Feasibility). Never mark a dossier `live` if its validator status is `REJECTED` or `REWORK REQUIRED`.

@@ -24,11 +24,15 @@ Activate this skill when:
 ## The Hard Locks
 
 1. **No retrieval during discovery:** Do not survey or summarize existing commercial devices or literature papers. Reason strictly from first-principles physics, geometry, and thermodynamic accounting.
-2. **Tag every variable explicitly:** Every parameter must be tagged as one of:
-   * `[established]` (physically verified constant or measured property)
-   * `[assumed]` (baseline geometry or operational condition)
-   * `[hypothesized]` (the candidate mechanism's derived behavior)
-   * `[unknown]` (unresolved open boundary)
+2. **Tag every variable and claim explicitly (8-label standard from `INVENTION_VALIDATOR.md`):**
+   * `[ESTABLISHED]` (published theory or verified constant)
+   * `[MEASURED]` (directly measured in a physical experiment)
+   * `[SIMULATED]` (produced by executable numerical code)
+   * `[CALCULATED]` (derived analytically from stated inputs)
+   * `[ASSUMED]` (baseline geometry or operational condition not yet demonstrated)
+   * `[HYPOTHESIS]` (proposed mechanism or expected behavior awaiting test)
+   * `[UNKNOWN]` (unresolved open boundary)
+   * `[CONTRADICTED]` (conflicts with reliable evidence or verified calculation)
 3. **Anti-Hedge Protocol:**
    * **Banned phrases:** Never write *further research is needed, it remains to be seen, promising, exciting, cutting-edge, paradigm-shifting, game-changer, revolutionary, groundbreaking, delve, tapestry, fascinating, robust, novel approach, in conclusion, at the end of the day.*
    * **Magnitude obligation:** Every claim must carry a number, an order-of-magnitude derivation, or an explicit statement of why it cannot be calculated.
@@ -94,7 +98,14 @@ Design the smallest safe experiment that separates the hypothesis from the conve
 * Explicitly state what the experiment cannot distinguish.
 
 ### Phase 7: Simulation Sweep Verification
-Where applicable, implement a standalone Python standard library simulation sweep (`hypotheses/simulations/exp*.py`) running 1,000 to 10,000 Monte Carlo or boundary-value trials with zero external dependencies to verify parameter sensitivity.
+Where applicable, implement a standalone Python standard library simulation sweep (`hypotheses/simulations/exp*.py`) running 1,000 to 10,000 Monte Carlo or boundary-value trials with zero external dependencies to verify parameter sensitivity. For sensing/tracing/communication systems, model the complete two-way path, finite 3D enclosure/boundary effects, transmitter leakage, receiver noise floor, and stochastic Langevin thermal noise, reporting detection probability ($P_d$) and false-alarm probability ($P_{\text{fa}}$).
+
+### Phase 7.5: Invention Validator Gate (`INVENTION_VALIDATOR.md`)
+Before marking any dossier `live` or finalizing Phase 8, execute the full protocol in `INVENTION_VALIDATOR.md`:
+1. Build an Assumption Audit Table and mark any downstream claim depending on an unsupported critical assumption as `NOT VALIDATED`.
+2. Audit the actual simulation source code (verdict: `CODE CONSISTENT`, `PARTIALLY CONSISTENT`, or `NOT CONSISTENT`).
+3. Run the prior-art and single-sentence novelty test; reject known circuit/device topologies under Phase 4.6 / Phase 5.
+4. Assign separate verdicts across all 7 areas (Physical, Mathematical, Simulation, Experimental, Prior-Art, Novelty, Practical Feasibility). Never mark a dossier `live` if its validator status is `REJECTED` or `REWORK REQUIRED`.
 
 ### Phase 8: Canonical Output Formatting
 Format the final discovery dossier using the exact 16-point template.
@@ -108,7 +119,7 @@ Every generated discovery dossier must contain all 16 numbered sections in this 
 3. **Falsification statement:** Specific measurable condition that kills the hypothesis, stated before the mechanism.
 4. **Hypothesis:** One concise, unhedged paragraph describing the physical core.
 5. **Why convention is insufficient here:** Precise physical and mathematical reasons existing technology and classical theorems fail.
-6. **Mechanism:** Step-by-step physical walkthrough with all variables tagged (`[established]`, `[assumed]`, `[hypothesized]`, `[unknown]`).
+6. **Mechanism:** Step-by-step physical walkthrough with all variables and claims tagged using the 8-label standard (`[ESTABLISHED]`, `[MEASURED]`, `[SIMULATED]`, `[CALCULATED]`, `[ASSUMED]`, `[HYPOTHESIS]`, `[UNKNOWN]`, `[CONTRADICTED]`).
 7. **Mathematical model:** Complete governing equations, derivation steps, and explicit dimensional checks.
 8. **Physical constraints:** Conservation limits, operational bounds, and breakdown thresholds.
 9. **Contradiction ledger:** Documented failure modes, edge-case limitations, and unresolved physical tensions.

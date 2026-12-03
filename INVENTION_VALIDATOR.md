@@ -1,4 +1,4 @@
-# Invention Validator — First-Principles Falsification Protocol
+# Invention Validator: First-Principles Falsification Protocol
 
 **Purpose:** Validate an invention idea before accepting its claims of physical validity, technical feasibility, novelty, or patent potential.
 
@@ -27,7 +27,7 @@ For every claim:
 
 Do not silently repair an idea and then report that the original idea was valid. Record every correction.
 
-## 2. Evidence labels — mandatory
+## 2. Evidence labels (mandatory)
 
 Every important statement must use one of these labels:
 
@@ -44,7 +44,7 @@ Every important statement must use one of these labels:
 
 Never describe an assumed value as measured, or a simulated result as experimentally confirmed.
 
-## 3. Assumption audit — do this before scoring
+## 3. Assumption audit (do this before scoring)
 
 Extract every assumption from the dossier, equations, code, configuration, and expected-results section.
 
@@ -78,9 +78,10 @@ For each proposed mechanism, answer:
 5. Are the equations dimensionally consistent?
 6. Are signs, units, coordinate systems, boundary conditions, and initial conditions correct?
 7. Are the claimed time scales, frequencies, forces, fields, temperatures, and power levels realistic?
-8. What losses and parasitic effects could suppress the effect?
-9. Is the mechanism valid across the full claimed operating range, or only in a narrow ideal case?
-10. What simpler known mechanism could explain the same output?
+8. What losses, parasitic effects, and finite-geometry or boundary-return effects could suppress the effect?
+9. For any sensing, communication, or tracing system: is the complete two-way path (Tx -> medium -> tag -> medium -> Rx, including Tx leakage, ambient noise, and receiver CMRR/bandwidth) modeled rather than an inbound-only or 1D infinite-slab approximation?
+10. Is the mechanism valid across the full claimed operating range, or only in a narrow ideal case?
+11. What simpler known mechanism could explain the same output?
 
 Do not accept a verbal mechanism when the equations describe a different process. Derive or independently verify the critical relationship instead of copying it from the dossier.
 
@@ -96,9 +97,9 @@ Check:
 - Are integration method, time step, sampling rate, convergence, and numerical stability adequate?
 - Are initial conditions and pulse timing implemented correctly?
 - Are all relevant components and interactions represented?
-- Are noise, tolerances, losses, coupling, loading, and environmental effects included where relevant?
+- Are noise (including stochastic Langevin thermal noise rather than deterministic seeds alone), tolerances, losses, coupling, loading, and environmental effects included where relevant?
 - Are random seeds and Monte Carlo distributions justified?
-- Are enough trials run, and are distributions and failure rates reported?
+- Are enough trials run, and are distributions, non-acquisition rates, detection probability ($P_d$), and false-alarm probability ($P_{\text{fa}}$) reported rather than raw field amplitude or nominal SNR alone?
 - Is the baseline meaningful? Report absolute signal and noise as well as ratios.
 - Are the controls and negative cases actually simulated?
 - Can an independent implementation reproduce the result?
@@ -168,7 +169,7 @@ A useful falsification test must include:
 
 Include negative controls and compare against the strongest reasonable conventional baseline. Avoid choosing a threshold after seeing the result.
 
-## 8. Novelty test — identify the actual contribution
+## 8. Novelty test: identify the actual contribution
 
 Write one sentence in this format:
 
@@ -187,7 +188,7 @@ Then answer:
 
 A new name, new diagram, new parameter value, new application, or combination of familiar components is not automatically an invention.
 
-## 9. Iteration loop — repeat until the claim is defensible
+## 9. Iteration loop: repeat until the claim is defensible
 
 Use this loop after every review:
 
@@ -236,7 +237,7 @@ At each iteration:
 6. Recheck novelty because a revised mechanism may overlap with different prior art.
 7. Keep rejected approaches in a contradiction log.
 
-Do not iterate merely to obtain a higher score. The goal is a correct, testable, distinct contribution—not a positive verdict.
+Do not iterate merely to obtain a higher score. The goal is a correct, testable, distinct contribution, not a positive verdict.
 
 ## 10. Mandatory questions to ask the inventor
 
@@ -273,12 +274,12 @@ Overall status must be one of:
 
 - **REJECTED:** a central claim is contradicted or the mechanism cannot work as described.
 - **REWORK REQUIRED:** a critical assumption, derivation, or simulation is unsupported or incorrect.
-- **PLAUSIBLE — UNVERIFIED:** no decisive contradiction found, but key claims remain untested.
-- **POTENTIALLY NOVEL — NEEDS EVIDENCE:** a specific difference from located prior art is identified, but its value or validity remains unproven.
-- **EXPERIMENTALLY SUPPORTED — NOVELTY UNRESOLVED:** relevant physical results exist, but novelty has not been established.
+- **PLAUSIBLE - UNVERIFIED:** no decisive contradiction found, but key claims remain untested.
+- **POTENTIALLY NOVEL - NEEDS EVIDENCE:** a specific difference from located prior art is identified, but its value or validity remains unproven.
+- **EXPERIMENTALLY SUPPORTED - NOVELTY UNRESOLVED:** relevant physical results exist, but novelty has not been established.
 - **STRONG CANDIDATE FOR EXPERT REVIEW:** mechanism, evidence, and prior-art comparison are sufficiently developed for independent scientific and patent review.
 
-Never use “100% novel,” “guaranteed invention,” or “patentable” as an automated verdict.
+Never use "100% novel," "guaranteed invention," or "patentable" as an automated verdict. When pairing with the 16-point dossier scorecard (`SKILL.md` Section 15), never promote a `REWORK REQUIRED` or `REJECTED` verdict to `live` regardless of the numeric scorecard total.
 
 ## 12. Required review report format
 
@@ -325,4 +326,4 @@ Give the single most important change or question for the next iteration.
 - Keep a dated iteration and contradiction history.
 - A negative result is useful progress if it prevents a false claim.
 
-**Success means reaching the most accurate conclusion supported by evidence—even if that conclusion is that the invention is not novel or does not work.**
+**Success means reaching the most accurate conclusion supported by evidence, even if that conclusion is that the invention is not novel or does not work.**
