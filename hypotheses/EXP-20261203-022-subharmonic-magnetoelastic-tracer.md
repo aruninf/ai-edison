@@ -82,9 +82,12 @@ A passive mechanical torsion resonator carrying a permanent magnet, whose rotati
 | Monte Carlo lock rate ($2\text{ - }7\text{ m}$, $10\text{ s}$) | - | $92.2\%$ ($922/1000$ trials) | `[hypothesized]` |
 | Median dissipated power | $P_{\text{diss}}$ | $0.006\text{ nW}$ | `[hypothesized]` |
 
-## 13. Applications
-- **Near-term:** Zero-battery asset tracking inside sealed aluminum shipping cases, stainless-steel industrial/medical autoclaves, and concrete-encased infrastructure.
+## 13. Applications & Architectural Upgrades
+- **Near-term:** Zero-battery asset tracking inside sealed aluminum shipping cases ($3\text{ - }100\text{ mm}$ walls at $1\text{ - }2\text{ m}$), stainless-steel industrial/medical autoclaves, and concrete-encased infrastructure.
 - **Long-horizon:** Multi-decade subsea pipeline/equipment tagging, underground utility/mining asset localization, and battery-free medical/surgical instrument verification inside the human body.
+- **Upgrade A (Solid-State Bias Locking):** Replace the moving outer gimbal with a stationary $5\text{ mT}$ axial bias magnet glued to the capsule housing along $\hat{n}$ ($100\times$ Earth's $50\ \mu\text{T}$ field), pinning $\vec{B}_{\text{local}}$ within $0.01\text{ rad}$ of $\hat{n}$ with zero moving bearings or fluid.
+- **Upgrade B (Coupled-Pair Frequency-Comb ID):** Dipolar-couple 2 to 3 nonlinear resonators ($3\text{ mm}$ spacing) under a single $30\text{ Hz}$ pump to generate a unique intermodulation sideband comb ($f_1, f_2, |f_1-f_2|, 2f_1-f_2$) encoding multi-bit IDs with minimal magnet count.
+- **Upgrade C (Chiral Phase-Bistability State Sensing):** Use a small breakaway/thermal bias tab ($\pm 0.02\text{ rad}$) to force deterministic locking into Phase $0$ (intact) or Phase $\pi$ (tampered/overheated) relative to the $30\text{ Hz}$ pump clock.
 
 ## 14. Unresolved questions
 1. Can a micro-fabricated neutral-buoyancy outer gimbal achieve $< 0.02\text{ rad}$ alignment accuracy under $1\text{ - }5\text{ g}$ shock loads without fluid-damping degradation of the inner vacuum-sealed resonator?
